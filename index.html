@@ -157,7 +157,7 @@ input.ti:focus{outline:none;border-color:var(--accent);box-shadow:var(--glow)}
 /* profile */
 .set{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
 .set:last-child{border-bottom:0}
-.set select,.set input[type=time]{background:var(--soft);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:8px;font:inherit}
+.set select,.set input[type=time],.set input[type=text]{background:var(--soft);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:8px;font:inherit}
 .heat{display:grid;grid-template-columns:repeat(14,1fr);gap:4px;margin-top:8px}
 .heat i{aspect-ratio:1;border-radius:4px;background:var(--soft)}
 .heat i.a{background:rgba(34,232,255,.35)}.heat i.b{background:var(--accent)}.heat i.f{background:#5aa2ff55;outline:1px solid #5aa2ff}
@@ -194,7 +194,8 @@ html.calm *{animation:none!important;transition:none!important}
 <script>
 'use strict';
 /* ===== config ===== */
-const API = '';            // reminder service URL (set by tools when the Telegram bot is deployed)
+const API = 'https://vps.tail9310a3.ts.net:8443';   // reminder bot's report endpoint; it only answers reports that carry the secret code
+const TIME = /^([01]\d|2[0-3]):[0-5]\d$/;
 const KEY = 'poliglot-v1';
 const COURSES = [
   {code:'la',name:'Łacina',glyph:'LA',col:'#ffd84a'},
@@ -310,7 +311,13 @@ function addXP(n){S.xp+=n;const t=today();const d=S.days[t]||(S.days[t]={xp:0,s:
 function newBadges(){const out=[];BADGES.forEach(b=>{if(!S.badges[b[0]]&&b[3](S)){S.badges[b[0]]=today();out.push(b);}});return out;}
 
 /* ===== reminder sync (Telegram bot) ===== */
-function ping(){if(!API||!S.set.key)return;try{const ls=liveStreak();fetch(API+'/ping',{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({key:S.set.key,date:today(),done:!!ls.done,streak:ls.n,xp:todayXP(),goal:S.set.goal,course:course?course.meta.name:'',remind:S.set.remind,rescue:S.set.rescue,tz:Intl.DateTimeFormat().resolvedOptions().timeZone})}).catch(()=>{});}catch(e){}}
+let link='';   // '' unknown, 'ok', 'badkey', 'off'
+function ping(times){if(!API||!S.set.key)return Promise.resolve('');const was=link,ls=liveStreak(),p={key:S.set.key,date:today(),done:!!ls.done,streak:ls.n,course:course?course.meta.name:''};
+  if(times){p.remind=S.set.remind;p.rescue=S.set.rescue;}
+  return fetch(API+'/ping',{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)}).then(async r=>{let ch=false;
+    if(r.status===200){link='ok';const j=await r.json();if(TIME.test(j.remind)&&TIME.test(j.rescue)&&(j.remind!==S.set.remind||j.rescue!==S.set.rescue)){S.set.remind=j.remind;S.set.rescue=j.rescue;save();ch=true;}}
+    else link=r.status===403?'badkey':'off';
+    if((ch||was!==link)&&tab==='profile'&&!L&&$('#modal').classList.contains('hide'))render();return link;}).catch(()=>{link='off';return link;});}
 
 /* ===== views ===== */
 let tab='home';
@@ -378,13 +385,19 @@ function vProfile(){const r=rankOf(S.xp),ls=liveStreak();
     <div class="set"><span>Dźwięki</span>${sel('sound',[[true,'włączone'],[false,'wyłączone']])}</div>
     <div class="set"><span>Większy tekst</span>${sel('big',[[false,'nie'],[true,'tak']])}</div>
     <div class="set"><span>Bez animacji</span>${sel('calm',[[false,'nie'],[true,'tak']])}</div></div>
-  <div class="card"><h3>Przypomnienia (Telegram)</h3>
-    <p class="sub">${API&&S.set.key?'Połączono. Bot pisze tylko wtedy, gdy dzień nie jest jeszcze zaliczony.':'Niepołączone. Otwórz aplikację linkiem, który wysłał ci bot na Telegramie.'}</p>
-    <div class="set"><span>Przypomnienie</span><input type="time" data-set="remind" value="${esc(S.set.remind)}"></div>
-    <div class="set"><span>Ratunek serii</span><input type="time" data-set="rescue" value="${esc(S.set.rescue)}"></div></div>
+  <div class="card"><h3>Przypomnienia (Telegram)</h3><p class="sub">${linkMsg()}</p>
+    ${!S.set.key||link==='badkey'?`<div class="set"><input type="text" id="pairkey" placeholder="kod z bota" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" style="flex:1;min-width:0"><button class="btn" style="width:auto;padding:10px 16px" data-a="pair">Połącz</button></div>`:''}
+    ${S.set.key?`<div class="set"><span>Przypomnienie</span><input type="time" data-set="remind" value="${esc(S.set.remind)}"></div>
+    <div class="set"><span>Ratunek serii</span><input type="time" data-set="rescue" value="${esc(S.set.rescue)}"></div>
+    <button class="btn ghost" style="margin-top:10px" data-a="unpair">Rozłącz</button>`:''}</div>
   <div class="card"><h3>Kopia zapasowa</h3><p class="sub">Postęp żyje w tej przeglądarce. Skopiuj go, żeby przenieść na inne urządzenie.</p>
     <div class="row"><button class="btn ghost" data-a="export">Kopiuj kopię</button><button class="btn ghost" data-a="import">Wczytaj kopię</button></div>
     <button class="btn ghost" style="margin-top:8px;color:var(--bad)" data-a="reset">Wyczyść postęp</button></div>`;}
+function linkMsg(){return !S.set.key?'Niepołączone. Napisz do bota /polacz, skopiuj kod i wklej go tutaj.'
+  :link==='ok'?'Połączono ✓ Bot sam widzi, kiedy dzień jest zaliczony, i wtedy milczy.'
+  :link==='badkey'?'Ten kod nie pasuje. Napisz do bota /polacz i wklej aktualny kod.'
+  :link==='off'?'Kod zapisany, ale bot teraz nie odpowiada (brak sieci?). Spróbuję przy następnym otwarciu.'
+  :'Kod zapisany. Sprawdzam połączenie…';}
 function vWelcome(){return `<div class="card" style="text-align:center;margin-top:8vh">${raven('cheer',150).replace('<svg','<svg style="margin:0 auto"')}
   <h1 style="margin-top:8px">Poliglot</h1><p>Krótkie lekcje, seria dni i kruk, który pilnuje, żebyś wracał. Wybierz pierwszy język — resztę dodasz w każdej chwili.</p>
   <button class="btn" data-a="courses">Wybierz język</button></div>`;}
@@ -577,16 +590,18 @@ const ACT = {
   key(d){const ti=$('#ti');if(!ti)return;const a=ti.selectionStart,b=ti.selectionEnd;ti.value=ti.value.slice(0,a)+d.c+ti.value.slice(b);ti.focus();ti.setSelectionRange(a+1,a+1);},
   checktype(){const s=L.q[L.i];if(L.answered)return;const ti=$('#ti');const a=normT(ti.value),b=normT(s.item.t);if(!a)return;ti.blur();
     if(a===b)return grade(s,true);if(noAcc(a)===noAcc(b))return grade(s,true,'Uwaga na akcenty.');if(b.length>=5&&lev(noAcc(a),noAcc(b))<=1)return grade(s,true,'Literówka — zobacz poprawny zapis.');grade(s,false);},
-  export(){const txt=JSON.stringify(S);modal(`<h2>Kopia zapasowa</h2><p class="sub">Skopiuj i zachowaj (np. w Notatkach).</p><textarea id="bk" readonly>${esc(txt)}</textarea><div class="row" style="margin-top:10px"><button class="btn" data-a="copybk">Kopiuj</button><button class="btn ghost" data-a="close">Zamknij</button></div>`);},
+  export(){const txt=JSON.stringify(Object.assign({},S,{set:Object.assign({},S.set,{key:''})}));modal(`<h2>Kopia zapasowa</h2><p class="sub">Skopiuj i zachowaj (np. w Notatkach).</p><textarea id="bk" readonly>${esc(txt)}</textarea><div class="row" style="margin-top:10px"><button class="btn" data-a="copybk">Kopiuj</button><button class="btn ghost" data-a="close">Zamknij</button></div>`);},
   copybk(){const ta=$('#bk');ta.select();(navigator.clipboard?navigator.clipboard.writeText(ta.value):Promise.reject()).then(()=>toast('Skopiowano.')).catch(()=>{try{document.execCommand('copy');toast('Skopiowano.');}catch(e){toast('Zaznacz i skopiuj ręcznie.');}});},
   import(){modal(`<h2>Wczytaj kopię</h2><p class="sub">Wklej tekst kopii. Zastąpi postęp na tym urządzeniu.</p><textarea id="bk" placeholder="{...}"></textarea><div class="row" style="margin-top:10px"><button class="btn" data-a="loadbk">Wczytaj</button><button class="btn ghost" data-a="close">Anuluj</button></div>`);},
   async loadbk(){try{const j=JSON.parse($('#bk').value);if(!j||j.v!==1||!j.items)throw 0;const key=S.set.key;localStorage.setItem(KEY,JSON.stringify(j));load();if(key&&!S.set.key)S.set.key=key;save();if(S.course)course=await loadCourse(S.course);closeModal();render();toast('Kopia wczytana.');}catch(e){toast('To nie wygląda na kopię Poliglota.');}},
+  pair(){const v=($('#pairkey').value||'').trim();if(!/^[A-Za-z0-9_-]{16,64}$/.test(v))return toast('To nie wygląda na kod z bota.');S.set.key=v;link='';save();render();ping().then(r=>{if(r==='ok')toast('Połączono z botem.');});},
+  unpair(){S.set.key='';link='';save();render();},
   reset(){mConfirm('Wyczyścić cały postęp na tym urządzeniu?','Wyczyść','reset2');},
   reset2(){const key=S.set.key;S=DEF();S.set.key=key;save();course=null;closeModal();tab='home';render();}
 };
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;if(e.target.id==='modal')return;const f=ACT[b.dataset.a];if(f)f(b.dataset,b);});
 $('#modal').addEventListener('click',e=>{if(e.target.id==='modal'&&!(L&&!L.finished&&false))closeModal();});
-document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.set;if(!k)return;let v=e.target.value;if(v==='true')v=true;else if(v==='false')v=false;else if(k==='goal'||k==='rate')v=+v;S.set[k]=v;save();render();if(k==='remind'||k==='rescue'||k==='goal')ping();});
+document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.set;if(!k)return;let v=e.target.value;if(v==='true')v=true;else if(v==='false')v=false;else if(k==='goal'||k==='rate')v=+v;S.set[k]=v;save();render();if(k==='remind'||k==='rescue')ping(true);});
 
 /* ===== init ===== */
 (async function init(){
