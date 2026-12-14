@@ -1,0 +1,955 @@
+{
+  "code": "la",
+  "name": "Łacina",
+  "native": "Latina",
+  "tts": "it-IT",
+  "rtl": false,
+  "effort": 3,
+  "pitch": "Łacina ma odmianę jak polski (przypadki i końcówki), a tysiące jej słów już znasz z polskiego i angielskiego; tu uczysz się sentencji, które będziesz spotykać całe życie.",
+  "mascot": {
+    "t": "corvus",
+    "r": "korwus"
+  },
+  "cheer": [
+    {
+      "t": "Euge!",
+      "pl": "Brawo!"
+    },
+    {
+      "t": "Macte virtute!",
+      "pl": "Tak trzymaj!"
+    },
+    {
+      "t": "Optime!",
+      "pl": "Znakomicie!"
+    },
+    {
+      "t": "Perge!",
+      "pl": "Dalej!"
+    }
+  ],
+  "units": [
+    {
+      "id": "la-u1",
+      "title": "Salve!",
+      "icon": "👋",
+      "tip": "Łacina nie ma rodzajników, a wiele słów już znasz z polskiego i angielskiego (amicus → amikoszoneria, homo → Homo sapiens). W klasycznej wymowie c czytamy jak k, v jak w, ae jak aj: «salve» = «salwe».",
+      "items": [
+        {
+          "id": "la-u1-01",
+          "k": "w",
+          "t": "salve",
+          "pl": "witaj (cześć)",
+          "hint": "jak «salut» i ang. salvation: dosłownie «bądź zdrów»"
+        },
+        {
+          "id": "la-u1-02",
+          "k": "w",
+          "t": "vale",
+          "pl": "bywaj zdrów (do widzenia)",
+          "hint": "jak ang. valid: bądź mocny, zdrów"
+        },
+        {
+          "id": "la-u1-03",
+          "k": "w",
+          "t": "ita",
+          "pl": "tak"
+        },
+        {
+          "id": "la-u1-04",
+          "k": "w",
+          "t": "non",
+          "pl": "nie",
+          "hint": "jak ang. non-, polskie «nonsens»"
+        },
+        {
+          "id": "la-u1-05",
+          "k": "w",
+          "t": "gratias",
+          "pl": "dzięki",
+          "hint": "jak «gracja», ang. grateful"
+        },
+        {
+          "id": "la-u1-06",
+          "k": "w",
+          "t": "amicus",
+          "pl": "przyjaciel",
+          "hint": "jak «amikoszoneria», ang. amicable"
+        },
+        {
+          "id": "la-u1-07",
+          "k": "w",
+          "t": "homo",
+          "pl": "człowiek",
+          "hint": "Homo sapiens"
+        },
+        {
+          "id": "la-u1-08",
+          "k": "w",
+          "t": "vir",
+          "pl": "mąż (mężczyzna)",
+          "hint": "jak ang. virile, polskie «wirylny»"
+        },
+        {
+          "id": "la-u1-09",
+          "k": "p",
+          "t": "quid agis?",
+          "pl": "co słychać?"
+        },
+        {
+          "id": "la-u1-10",
+          "k": "p",
+          "t": "bene, gratias",
+          "pl": "dobrze, dziękuję"
+        },
+        {
+          "id": "la-u1-11",
+          "k": "p",
+          "t": "nomen mihi est Adam",
+          "pl": "mam na imię Adam"
+        },
+        {
+          "id": "la-u1-12",
+          "k": "p",
+          "t": "salve, amice",
+          "pl": "witaj, przyjacielu"
+        },
+        {
+          "id": "la-u1-13",
+          "k": "p",
+          "t": "ave atque vale",
+          "pl": "witaj i żegnaj"
+        }
+      ]
+    },
+    {
+      "id": "la-u2",
+      "title": "Sum — jestem",
+      "icon": "🪞",
+      "tip": "Czasownik niesie osobę, jak w polskim: -m = ja (sum), -s = ty (es), -t = on (est), -mus = my, -nt = oni. Dlatego «ego» i «tu» dodajemy tylko dla podkreślenia (ego → egoista). Nie ma rodzajników.",
+      "items": [
+        {
+          "id": "la-u2-01",
+          "k": "w",
+          "t": "ego",
+          "pl": "ja",
+          "hint": "jak «ego», «egoista»"
+        },
+        {
+          "id": "la-u2-02",
+          "k": "w",
+          "t": "tu",
+          "pl": "ty"
+        },
+        {
+          "id": "la-u2-03",
+          "k": "w",
+          "t": "sum",
+          "pl": "jestem"
+        },
+        {
+          "id": "la-u2-04",
+          "k": "w",
+          "t": "es",
+          "pl": "jesteś"
+        },
+        {
+          "id": "la-u2-05",
+          "k": "w",
+          "t": "est",
+          "pl": "jest (on/ona/ono)",
+          "hint": "jak ang. is, niem. ist"
+        },
+        {
+          "id": "la-u2-06",
+          "k": "w",
+          "t": "sumus",
+          "pl": "jesteśmy"
+        },
+        {
+          "id": "la-u2-07",
+          "k": "w",
+          "t": "sunt",
+          "pl": "są"
+        },
+        {
+          "id": "la-u2-08",
+          "k": "w",
+          "t": "et",
+          "pl": "i",
+          "hint": "jak fr. et"
+        },
+        {
+          "id": "la-u2-09",
+          "k": "w",
+          "t": "sed",
+          "pl": "ale"
+        },
+        {
+          "id": "la-u2-10",
+          "k": "p",
+          "t": "cogito ergo sum",
+          "pl": "myślę, więc jestem"
+        },
+        {
+          "id": "la-u2-11",
+          "k": "p",
+          "t": "homo sum",
+          "pl": "jestem człowiekiem"
+        },
+        {
+          "id": "la-u2-12",
+          "k": "p",
+          "t": "ubi es?",
+          "pl": "gdzie jesteś?"
+        },
+        {
+          "id": "la-u2-13",
+          "k": "p",
+          "t": "ego sum via et veritas et vita",
+          "pl": "ja jestem drogą i prawdą, i życiem"
+        }
+      ]
+    },
+    {
+      "id": "la-u3",
+      "title": "Sentencje, które już znasz",
+      "icon": "🏛️",
+      "tip": "Znasz je z polskiego. Czasownik w 1. os. czasu przeszłego kończy się na -i (veni, vidi, vici = przyszedłem, zobaczyłem, zwyciężyłem), a «carpe» to rozkaźnik: chwytaj!",
+      "items": [
+        {
+          "id": "la-u3-01",
+          "k": "w",
+          "t": "veni",
+          "pl": "przyszedłem"
+        },
+        {
+          "id": "la-u3-02",
+          "k": "w",
+          "t": "vidi",
+          "pl": "zobaczyłem",
+          "hint": "jak «wideo», ang. video"
+        },
+        {
+          "id": "la-u3-03",
+          "k": "w",
+          "t": "vici",
+          "pl": "zwyciężyłem"
+        },
+        {
+          "id": "la-u3-04",
+          "k": "w",
+          "t": "carpe",
+          "pl": "chwytaj"
+        },
+        {
+          "id": "la-u3-05",
+          "k": "w",
+          "t": "dies",
+          "pl": "dzień",
+          "hint": "jak «dziennik», ang. diary"
+        },
+        {
+          "id": "la-u3-06",
+          "k": "w",
+          "t": "alea",
+          "pl": "kostka (do gry)",
+          "hint": "jak «aleatoryczny»: gra losowa"
+        },
+        {
+          "id": "la-u3-07",
+          "k": "w",
+          "t": "errare",
+          "pl": "błądzić",
+          "hint": "jak ang. error"
+        },
+        {
+          "id": "la-u3-08",
+          "k": "w",
+          "t": "humanum",
+          "pl": "ludzkie",
+          "hint": "jak «humanitarny»"
+        },
+        {
+          "id": "la-u3-09",
+          "k": "p",
+          "t": "veni, vidi, vici",
+          "pl": "przybyłem, zobaczyłem, zwyciężyłem"
+        },
+        {
+          "id": "la-u3-10",
+          "k": "p",
+          "t": "carpe diem",
+          "pl": "chwytaj dzień"
+        },
+        {
+          "id": "la-u3-11",
+          "k": "p",
+          "t": "alea iacta est",
+          "pl": "kości zostały rzucone"
+        },
+        {
+          "id": "la-u3-12",
+          "k": "p",
+          "t": "errare humanum est",
+          "pl": "błądzić jest rzeczą ludzką"
+        },
+        {
+          "id": "la-u3-13",
+          "k": "p",
+          "t": "in vino veritas",
+          "pl": "w winie prawda"
+        }
+      ]
+    },
+    {
+      "id": "la-u4",
+      "title": "Liczby",
+      "icon": "🔢",
+      "tip": "Cyfry rzymskie to łacińskie liczby: I = 1, V = 5, X = 10, L = 50, C = 100 (centum), D = 500, M = 1000 (mille). Reszta brzmi jak polskie przedrostki: duet, trio, kwartet, kwintet, procent, milimetr.",
+      "items": [
+        {
+          "id": "la-u4-01",
+          "k": "w",
+          "t": "unus",
+          "pl": "jeden",
+          "hint": "jak «unikat», «uni-»"
+        },
+        {
+          "id": "la-u4-02",
+          "k": "w",
+          "t": "duo",
+          "pl": "dwa",
+          "hint": "jak «duet»"
+        },
+        {
+          "id": "la-u4-03",
+          "k": "w",
+          "t": "tres",
+          "pl": "trzy",
+          "hint": "jak «trio», ang. tri-"
+        },
+        {
+          "id": "la-u4-04",
+          "k": "w",
+          "t": "quattuor",
+          "pl": "cztery",
+          "hint": "jak «kwartet»"
+        },
+        {
+          "id": "la-u4-05",
+          "k": "w",
+          "t": "quinque",
+          "pl": "pięć",
+          "hint": "jak «kwintet»"
+        },
+        {
+          "id": "la-u4-06",
+          "k": "w",
+          "t": "decem",
+          "pl": "dziesięć",
+          "hint": "jak «decymetr», ang. December"
+        },
+        {
+          "id": "la-u4-07",
+          "k": "w",
+          "t": "centum",
+          "pl": "sto",
+          "hint": "jak «procent», «centymetr»"
+        },
+        {
+          "id": "la-u4-08",
+          "k": "w",
+          "t": "mille",
+          "pl": "tysiąc",
+          "hint": "jak «milimetr», «milion»"
+        },
+        {
+          "id": "la-u4-09",
+          "k": "p",
+          "t": "primus inter pares",
+          "pl": "pierwszy wśród równych"
+        },
+        {
+          "id": "la-u4-10",
+          "k": "p",
+          "t": "e pluribus unum",
+          "pl": "z wielu jeden"
+        },
+        {
+          "id": "la-u4-11",
+          "k": "p",
+          "t": "unus pro omnibus, omnes pro uno",
+          "pl": "jeden za wszystkich, wszyscy za jednego"
+        },
+        {
+          "id": "la-u4-12",
+          "k": "p",
+          "t": "duo cum faciunt idem, non est idem",
+          "pl": "gdy dwóch robi to samo, to nie to samo"
+        },
+        {
+          "id": "la-u4-13",
+          "k": "p",
+          "t": "tertium non datur",
+          "pl": "trzeciego nie ma"
+        }
+      ]
+    },
+    {
+      "id": "la-u5",
+      "title": "Przypadki = polskie przypadki",
+      "icon": "🌹",
+      "tip": "Łacińskie przypadki to polskie: mianownik (kto?), dopełniacz (kogo?), celownik (komu?), biernik (kogo?), ablativus ≈ narzędnik (z kim? czym?) i wołacz. Odmieniasz końcówką, jak po polsku. Amicus: -us, -i, -o, -um, -o; rosa: -a, -ae, -ae, -am, -a.",
+      "items": [
+        {
+          "id": "la-u5-01",
+          "k": "w",
+          "t": "amici",
+          "pl": "przyjaciela (dopełniacz: kogo? czego?)"
+        },
+        {
+          "id": "la-u5-02",
+          "k": "w",
+          "t": "amico",
+          "pl": "przyjacielowi (celownik) / z przyjacielem (ablatiw)"
+        },
+        {
+          "id": "la-u5-03",
+          "k": "w",
+          "t": "amicum",
+          "pl": "przyjaciela (biernik: kogo? co?)"
+        },
+        {
+          "id": "la-u5-04",
+          "k": "w",
+          "t": "amice",
+          "pl": "przyjacielu (wołacz: o!)"
+        },
+        {
+          "id": "la-u5-05",
+          "k": "w",
+          "t": "rosa",
+          "pl": "róża (mianownik) / różą (ablatiw)",
+          "hint": "jak «róża», ang. rose"
+        },
+        {
+          "id": "la-u5-06",
+          "k": "w",
+          "t": "rosae",
+          "pl": "róży (dopełniacz / celownik)"
+        },
+        {
+          "id": "la-u5-07",
+          "k": "w",
+          "t": "rosam",
+          "pl": "różę (biernik: kogo? co?)"
+        },
+        {
+          "id": "la-u5-08",
+          "k": "w",
+          "t": "rosis",
+          "pl": "różom / różami (l.mn.)"
+        },
+        {
+          "id": "la-u5-09",
+          "k": "p",
+          "t": "vox populi, vox Dei",
+          "pl": "głos ludu, głosem Boga"
+        },
+        {
+          "id": "la-u5-10",
+          "k": "p",
+          "t": "non scholae sed vitae discimus",
+          "pl": "nie dla szkoły, lecz dla życia się uczymy"
+        },
+        {
+          "id": "la-u5-11",
+          "k": "p",
+          "t": "sub rosa",
+          "pl": "pod różą (w tajemnicy)"
+        },
+        {
+          "id": "la-u5-12",
+          "k": "p",
+          "t": "amicus certus in re incerta cernitur",
+          "pl": "prawdziwego przyjaciela poznaje się w biedzie"
+        },
+        {
+          "id": "la-u5-13",
+          "k": "p",
+          "t": "amicus Plato, sed magis amica veritas",
+          "pl": "Platon mi drogi, ale droższa prawda"
+        }
+      ]
+    },
+    {
+      "id": "la-u6",
+      "title": "Czasowniki",
+      "icon": "🗣️",
+      "tip": "Czasownik w 1. osobie kończy się na -o (amo, video, dico), jak polskie «-ę/-am». Słownik podaje właśnie tę formę. «Possum» = potrafię (jak «potencja»): possum + bezokolicznik.",
+      "items": [
+        {
+          "id": "la-u6-01",
+          "k": "w",
+          "t": "amo",
+          "pl": "kocham",
+          "hint": "jak «amant», ang. amateur"
+        },
+        {
+          "id": "la-u6-02",
+          "k": "w",
+          "t": "habeo",
+          "pl": "mam",
+          "hint": "jak ang. have, «habit»"
+        },
+        {
+          "id": "la-u6-03",
+          "k": "w",
+          "t": "video",
+          "pl": "widzę",
+          "hint": "jak «wideo»"
+        },
+        {
+          "id": "la-u6-04",
+          "k": "w",
+          "t": "dico",
+          "pl": "mówię",
+          "hint": "jak «dykcja», «dyktować»"
+        },
+        {
+          "id": "la-u6-05",
+          "k": "w",
+          "t": "facio",
+          "pl": "robię",
+          "hint": "jak «fakt», «fabryka»"
+        },
+        {
+          "id": "la-u6-06",
+          "k": "w",
+          "t": "volo",
+          "pl": "chcę",
+          "hint": "jak «wola», «wolny»"
+        },
+        {
+          "id": "la-u6-07",
+          "k": "w",
+          "t": "possum",
+          "pl": "mogę (potrafię)",
+          "hint": "jak «potencja», ang. possible"
+        },
+        {
+          "id": "la-u6-08",
+          "k": "w",
+          "t": "scio",
+          "pl": "wiem",
+          "hint": "jak ang. science"
+        },
+        {
+          "id": "la-u6-09",
+          "k": "p",
+          "t": "scio me nihil scire",
+          "pl": "wiem, że nic nie wiem"
+        },
+        {
+          "id": "la-u6-10",
+          "k": "p",
+          "t": "volo, non valeo",
+          "pl": "chcę, lecz nie mogę"
+        },
+        {
+          "id": "la-u6-11",
+          "k": "p",
+          "t": "dum spiro, spero",
+          "pl": "póki oddycham, mam nadzieję"
+        },
+        {
+          "id": "la-u6-12",
+          "k": "p",
+          "t": "audi, vide, tace",
+          "pl": "słuchaj, patrz, milcz"
+        },
+        {
+          "id": "la-u6-13",
+          "k": "p",
+          "t": "facta, non verba",
+          "pl": "czyny, nie słowa"
+        }
+      ]
+    },
+    {
+      "id": "la-u7",
+      "title": "Prawo i interesy",
+      "icon": "⚖️",
+      "tip": "Prawo i biznes Zachodu stoją na łacinie, a polskie słowa są jej dziećmi: pactum → pakt, lex → legalny, ius → jurysta, pecunia → pekuniarny, lucrum → lukratywny. Znając je, czytasz umowy.",
+      "items": [
+        {
+          "id": "la-u7-01",
+          "k": "w",
+          "t": "pactum",
+          "pl": "umowa (pakt)",
+          "hint": "jak «pakt»"
+        },
+        {
+          "id": "la-u7-02",
+          "k": "w",
+          "t": "lex",
+          "pl": "ustawa (prawo stanowione)",
+          "hint": "jak «legalny», ang. legal"
+        },
+        {
+          "id": "la-u7-03",
+          "k": "w",
+          "t": "ius",
+          "pl": "prawo (system, uprawnienie)",
+          "hint": "jak «jurysta», ang. jury"
+        },
+        {
+          "id": "la-u7-04",
+          "k": "w",
+          "t": "emptor",
+          "pl": "kupujący",
+          "hint": "ang. pre-empt: kupić pierwszym"
+        },
+        {
+          "id": "la-u7-05",
+          "k": "w",
+          "t": "bonus",
+          "pl": "dobry",
+          "hint": "jak «bonus», «bon»"
+        },
+        {
+          "id": "la-u7-06",
+          "k": "w",
+          "t": "fides",
+          "pl": "wiara (zaufanie)",
+          "hint": "jak ang. fidelity"
+        },
+        {
+          "id": "la-u7-07",
+          "k": "w",
+          "t": "pecunia",
+          "pl": "pieniądze",
+          "hint": "jak «pekuniarny»"
+        },
+        {
+          "id": "la-u7-08",
+          "k": "w",
+          "t": "lucrum",
+          "pl": "zysk",
+          "hint": "jak «lukratywny»"
+        },
+        {
+          "id": "la-u7-09",
+          "k": "p",
+          "t": "pacta sunt servanda",
+          "pl": "umów należy dotrzymywać"
+        },
+        {
+          "id": "la-u7-10",
+          "k": "p",
+          "t": "quid pro quo",
+          "pl": "coś za coś"
+        },
+        {
+          "id": "la-u7-11",
+          "k": "p",
+          "t": "bona fide",
+          "pl": "w dobrej wierze"
+        },
+        {
+          "id": "la-u7-12",
+          "k": "p",
+          "t": "caveat emptor",
+          "pl": "niech kupujący się strzeże"
+        },
+        {
+          "id": "la-u7-13",
+          "k": "p",
+          "t": "pecunia non olet",
+          "pl": "pieniądze nie śmierdzą"
+        }
+      ]
+    },
+    {
+      "id": "la-u8",
+      "title": "Wojna i sport",
+      "icon": "🛡️",
+      "tip": "Siła i walka w łacinie: bellum (wojna) kryje się w «rebelii», corpus to «korpus», mens to «mentalny», gladius to «gladiator». Hasło olimpijskie «citius, altius, fortius» to trzy stopnie wyższe: szybciej, wyżej, mocniej.",
+      "items": [
+        {
+          "id": "la-u8-01",
+          "k": "w",
+          "t": "bellum",
+          "pl": "wojna",
+          "hint": "jak «rebelia», ang. rebel"
+        },
+        {
+          "id": "la-u8-02",
+          "k": "w",
+          "t": "pax",
+          "pl": "pokój",
+          "hint": "jak «pacyfista»"
+        },
+        {
+          "id": "la-u8-03",
+          "k": "w",
+          "t": "victoria",
+          "pl": "zwycięstwo",
+          "hint": "jak «wiktoria»"
+        },
+        {
+          "id": "la-u8-04",
+          "k": "w",
+          "t": "fortis",
+          "pl": "silny (dzielny)",
+          "hint": "jak «fort», «forteca»"
+        },
+        {
+          "id": "la-u8-05",
+          "k": "w",
+          "t": "corpus",
+          "pl": "ciało",
+          "hint": "jak «korpus»"
+        },
+        {
+          "id": "la-u8-06",
+          "k": "w",
+          "t": "mens",
+          "pl": "umysł",
+          "hint": "jak «mentalny»"
+        },
+        {
+          "id": "la-u8-07",
+          "k": "w",
+          "t": "hostis",
+          "pl": "wróg",
+          "hint": "jak ang. hostile"
+        },
+        {
+          "id": "la-u8-08",
+          "k": "w",
+          "t": "gladius",
+          "pl": "miecz",
+          "hint": "jak «gladiator»"
+        },
+        {
+          "id": "la-u8-09",
+          "k": "p",
+          "t": "si vis pacem, para bellum",
+          "pl": "jeśli pragniesz pokoju, szykuj się do wojny"
+        },
+        {
+          "id": "la-u8-10",
+          "k": "p",
+          "t": "mens sana in corpore sano",
+          "pl": "w zdrowym ciele zdrowy duch"
+        },
+        {
+          "id": "la-u8-11",
+          "k": "p",
+          "t": "citius, altius, fortius",
+          "pl": "szybciej, wyżej, mocniej"
+        },
+        {
+          "id": "la-u8-12",
+          "k": "p",
+          "t": "vae victis",
+          "pl": "biada zwyciężonym"
+        },
+        {
+          "id": "la-u8-13",
+          "k": "p",
+          "t": "divide et impera",
+          "pl": "dziel i rządź"
+        }
+      ]
+    },
+    {
+      "id": "la-u9",
+      "title": "Siła i charakter",
+      "icon": "🔥",
+      "tip": "Łacińskie rzeczowniki to często polskie: fatum → fatalny, labor → laboratorium, virtus → wirtuoz, audax → ang. audacious. Hasła na tej lekcji to motta, które możesz mieć na ścianie na siłowni.",
+      "items": [
+        {
+          "id": "la-u9-01",
+          "k": "w",
+          "t": "fortuna",
+          "pl": "los (szczęście)",
+          "hint": "jak «fortuna», «fortunny»"
+        },
+        {
+          "id": "la-u9-02",
+          "k": "w",
+          "t": "amor",
+          "pl": "miłość",
+          "hint": "jak «amant», «amor»"
+        },
+        {
+          "id": "la-u9-03",
+          "k": "w",
+          "t": "fatum",
+          "pl": "przeznaczenie",
+          "hint": "jak «fatalny»"
+        },
+        {
+          "id": "la-u9-04",
+          "k": "w",
+          "t": "mors",
+          "pl": "śmierć",
+          "hint": "jak «mortalny»"
+        },
+        {
+          "id": "la-u9-05",
+          "k": "w",
+          "t": "virtus",
+          "pl": "męstwo (cnota)",
+          "hint": "jak «wirtuoz»"
+        },
+        {
+          "id": "la-u9-06",
+          "k": "w",
+          "t": "labor",
+          "pl": "praca (trud)",
+          "hint": "jak «laboratorium»"
+        },
+        {
+          "id": "la-u9-07",
+          "k": "w",
+          "t": "astra",
+          "pl": "gwiazdy",
+          "hint": "jak «astronomia», «astronauta»"
+        },
+        {
+          "id": "la-u9-08",
+          "k": "w",
+          "t": "audax",
+          "pl": "śmiały",
+          "hint": "jak ang. audacious"
+        },
+        {
+          "id": "la-u9-09",
+          "k": "p",
+          "t": "memento mori",
+          "pl": "pamiętaj o śmierci"
+        },
+        {
+          "id": "la-u9-10",
+          "k": "p",
+          "t": "amor fati",
+          "pl": "umiłowanie losu"
+        },
+        {
+          "id": "la-u9-11",
+          "k": "p",
+          "t": "per aspera ad astra",
+          "pl": "przez trudy do gwiazd"
+        },
+        {
+          "id": "la-u9-12",
+          "k": "p",
+          "t": "audentes fortuna iuvat",
+          "pl": "śmiałym szczęście sprzyja"
+        },
+        {
+          "id": "la-u9-13",
+          "k": "p",
+          "t": "labor omnia vincit",
+          "pl": "praca wszystko zwycięża"
+        }
+      ]
+    },
+    {
+      "id": "la-u10",
+      "title": "Czas",
+      "icon": "⏳",
+      "tip": "«Tempus» to «temporalny», «hora» to godzina (ang. hour), a «annus» zostaje w «annałach» i ang. annual. Przysłówki (hodie, cras, nunc) nie odmieniają się, więc uczysz się ich raz na zawsze.",
+      "items": [
+        {
+          "id": "la-u10-01",
+          "k": "w",
+          "t": "hodie",
+          "pl": "dzisiaj",
+          "hint": "z «hoc die»: tego dnia"
+        },
+        {
+          "id": "la-u10-02",
+          "k": "w",
+          "t": "cras",
+          "pl": "jutro"
+        },
+        {
+          "id": "la-u10-03",
+          "k": "w",
+          "t": "nunc",
+          "pl": "teraz"
+        },
+        {
+          "id": "la-u10-04",
+          "k": "w",
+          "t": "semper",
+          "pl": "zawsze",
+          "hint": "jak «semper fidelis»: zawsze wierny"
+        },
+        {
+          "id": "la-u10-05",
+          "k": "w",
+          "t": "numquam",
+          "pl": "nigdy",
+          "hint": "ne + umquam: nie kiedykolwiek"
+        },
+        {
+          "id": "la-u10-06",
+          "k": "w",
+          "t": "tempus",
+          "pl": "czas",
+          "hint": "jak «temporalny», ang. temporary"
+        },
+        {
+          "id": "la-u10-07",
+          "k": "w",
+          "t": "hora",
+          "pl": "godzina",
+          "hint": "jak ang. hour"
+        },
+        {
+          "id": "la-u10-08",
+          "k": "w",
+          "t": "annus",
+          "pl": "rok",
+          "hint": "jak «annały», ang. annual"
+        },
+        {
+          "id": "la-u10-09",
+          "k": "p",
+          "t": "tempus fugit",
+          "pl": "czas ucieka"
+        },
+        {
+          "id": "la-u10-10",
+          "k": "p",
+          "t": "nunc aut numquam",
+          "pl": "teraz albo nigdy"
+        },
+        {
+          "id": "la-u10-11",
+          "k": "p",
+          "t": "festina lente",
+          "pl": "spiesz się powoli"
+        },
+        {
+          "id": "la-u10-12",
+          "k": "p",
+          "t": "ad Kalendas Graecas",
+          "pl": "na święte nigdy (na greckie kalendy)"
+        },
+        {
+          "id": "la-u10-13",
+          "k": "p",
+          "t": "hic et nunc",
+          "pl": "tu i teraz"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,849 @@
+{
+  "code": "es",
+  "name": "Hiszpański",
+  "native": "Español",
+  "tts": "es-ES",
+  "rtl": false,
+  "effort": 2,
+  "pitch": "Hiszpański czyta się prawie tak, jak się pisze, a mnóstwo słów to kuzyni polskich i angielskich, więc skrót to: mów głoski dokładnie tak, jak widzisz litery.",
+  "mascot": {
+    "t": "cuervo",
+    "r": "kuerwo"
+  },
+  "cheer": [
+    {
+      "t": "¡Vamos!",
+      "pl": "Dawaj!"
+    },
+    {
+      "t": "¡Muy bien!",
+      "pl": "Bardzo dobrze!"
+    },
+    {
+      "t": "¡Eso es!",
+      "pl": "O to chodzi!"
+    },
+    {
+      "t": "¡Sigue así!",
+      "pl": "Tak trzymaj!"
+    }
+  ],
+  "units": [
+    {
+      "id": "es-u1",
+      "title": "Pierwszy kontakt",
+      "icon": "👋",
+      "tip": "Hiszpański czytasz prawie jak po polsku: a, e, i, o, u brzmią czysto. Pytania mają dwa znaki: ¿ na początku i ? na końcu, wykrzykniki tak samo: ¡ … !. Akcent (á, é, í, ó, ú) pokazuje, która sylaba jest mocna.",
+      "items": [
+        {
+          "id": "es-u1-01",
+          "k": "w",
+          "t": "hola",
+          "r": "ola",
+          "pl": "cześć",
+          "hint": "h jest nieme: czytasz «ola»"
+        },
+        {
+          "id": "es-u1-02",
+          "k": "w",
+          "t": "adiós",
+          "pl": "do widzenia",
+          "hint": "jak francuskie «adieu»; s na końcu wyraźne"
+        },
+        {
+          "id": "es-u1-03",
+          "k": "w",
+          "t": "gracias",
+          "r": "grasjas",
+          "pl": "dziękuję",
+          "hint": "c przed i/e to «s» (w Hiszpanii jak angielskie th)"
+        },
+        {
+          "id": "es-u1-04",
+          "k": "w",
+          "t": "perdón",
+          "pl": "przepraszam",
+          "hint": "jak angielskie «pardon»"
+        },
+        {
+          "id": "es-u1-05",
+          "k": "w",
+          "t": "sí",
+          "pl": "tak"
+        },
+        {
+          "id": "es-u1-06",
+          "k": "w",
+          "t": "no",
+          "pl": "nie",
+          "hint": "tak samo jak po angielsku"
+        },
+        {
+          "id": "es-u1-07",
+          "k": "w",
+          "t": "vale",
+          "r": "bale",
+          "pl": "dobra, ok",
+          "hint": "v czytasz jak «b»: «bale»"
+        },
+        {
+          "id": "es-u1-08",
+          "k": "w",
+          "t": "encantado",
+          "pl": "miło mi",
+          "hint": "jak «enchanted»; kobieta mówi «encantada»"
+        },
+        {
+          "id": "es-u1-09",
+          "k": "p",
+          "t": "por favor",
+          "pl": "proszę",
+          "hint": "po angielsku «for favor»"
+        },
+        {
+          "id": "es-u1-10",
+          "k": "p",
+          "t": "buenos días",
+          "pl": "dzień dobry",
+          "hint": "jak «bon» z «bonus»"
+        },
+        {
+          "id": "es-u1-11",
+          "k": "p",
+          "t": "¿cómo estás?",
+          "pl": "jak się masz?"
+        },
+        {
+          "id": "es-u1-12",
+          "k": "p",
+          "t": "no entiendo",
+          "pl": "nie rozumiem"
+        },
+        {
+          "id": "es-u1-13",
+          "k": "p",
+          "t": "¿hablas inglés?",
+          "r": "ablas inglés",
+          "pl": "mówisz po angielsku?",
+          "hint": "h nieme: «ablas»"
+        }
+      ]
+    },
+    {
+      "id": "es-u2",
+      "title": "Kim jestem",
+      "icon": "🙋",
+      "tip": "Zaimków yo, tú zwykle nie mówisz: końcówka czasownika wystarczy, jak w polskim (soy = jestem, trabajo = pracuję). «Być» to soy (jestem), eres (jesteś), es (jest). Mężczyzna kończy przymiotnik na -o, kobieta na -a.",
+      "items": [
+        {
+          "id": "es-u2-01",
+          "k": "w",
+          "t": "yo",
+          "r": "jo",
+          "pl": "ja",
+          "hint": "y czytasz jak polskie «j»"
+        },
+        {
+          "id": "es-u2-02",
+          "k": "w",
+          "t": "tú",
+          "pl": "ty"
+        },
+        {
+          "id": "es-u2-03",
+          "k": "w",
+          "t": "él",
+          "pl": "on"
+        },
+        {
+          "id": "es-u2-04",
+          "k": "w",
+          "t": "nombre",
+          "pl": "imię, nazwisko",
+          "hint": "jak polskie «nomen omen», angielskie «name»"
+        },
+        {
+          "id": "es-u2-05",
+          "k": "w",
+          "t": "polaco",
+          "pl": "Polak",
+          "hint": "bardzo podobne do polskiego słowa"
+        },
+        {
+          "id": "es-u2-06",
+          "k": "w",
+          "t": "amigo",
+          "pl": "przyjaciel, kolega",
+          "hint": "jak «amigo» z angielskiego i włoskiego"
+        },
+        {
+          "id": "es-u2-07",
+          "k": "w",
+          "t": "trabajo",
+          "r": "trabacho",
+          "pl": "praca",
+          "hint": "j to ostre «ch»: «trabacho»"
+        },
+        {
+          "id": "es-u2-08",
+          "k": "w",
+          "t": "empresa",
+          "pl": "firma",
+          "hint": "jak angielskie «enterprise»"
+        },
+        {
+          "id": "es-u2-09",
+          "k": "p",
+          "t": "me llamo Adam",
+          "r": "me jamo",
+          "pl": "mam na imię Adam",
+          "hint": "ll czytasz jak «j»: «me jamo»"
+        },
+        {
+          "id": "es-u2-10",
+          "k": "p",
+          "t": "soy de Polonia",
+          "pl": "jestem z Polski"
+        },
+        {
+          "id": "es-u2-11",
+          "k": "p",
+          "t": "soy empresario",
+          "pl": "jestem przedsiębiorcą",
+          "hint": "jak angielskie «entrepreneur»"
+        },
+        {
+          "id": "es-u2-12",
+          "k": "p",
+          "t": "trabajo en ventas",
+          "r": "trabacho en bentas",
+          "pl": "pracuję w sprzedaży",
+          "hint": "v czytasz jak «b»"
+        },
+        {
+          "id": "es-u2-13",
+          "k": "p",
+          "t": "¿y tú?",
+          "pl": "a ty?"
+        }
+      ]
+    },
+    {
+      "id": "es-u3",
+      "title": "Liczby i pieniądze",
+      "icon": "💶",
+      "tip": "Liczby 1-10: uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez. Ucz się ich z angielskim w tle (dos jak duo, tres jak très). Cien to setka. Przy kursach i stawkach liczysz tak samo jak w Polsce, tylko mówisz po hiszpańsku.",
+      "items": [
+        {
+          "id": "es-u3-01",
+          "k": "w",
+          "t": "uno",
+          "pl": "jeden",
+          "hint": "jak polskie «uno» z karcianej gry"
+        },
+        {
+          "id": "es-u3-02",
+          "k": "w",
+          "t": "dos",
+          "pl": "dwa",
+          "hint": "jak angielskie «duo»"
+        },
+        {
+          "id": "es-u3-03",
+          "k": "w",
+          "t": "tres",
+          "pl": "trzy",
+          "hint": "jak francuskie «très»"
+        },
+        {
+          "id": "es-u3-04",
+          "k": "w",
+          "t": "cinco",
+          "r": "sinko",
+          "pl": "pięć",
+          "hint": "c przed i to «s»: «sinko» (w Hiszpanii miękkie th)"
+        },
+        {
+          "id": "es-u3-05",
+          "k": "w",
+          "t": "diez",
+          "r": "djes",
+          "pl": "dziesięć",
+          "hint": "z na końcu jak «s» (w Hiszpanii miękkie th)"
+        },
+        {
+          "id": "es-u3-06",
+          "k": "w",
+          "t": "cien",
+          "r": "sjen",
+          "pl": "sto",
+          "hint": "jak angielskie «cent»"
+        },
+        {
+          "id": "es-u3-07",
+          "k": "w",
+          "t": "dinero",
+          "pl": "pieniądze",
+          "hint": "jak «denar», «dinar»"
+        },
+        {
+          "id": "es-u3-08",
+          "k": "w",
+          "t": "precio",
+          "r": "presjo",
+          "pl": "cena",
+          "hint": "jak angielskie «price»"
+        },
+        {
+          "id": "es-u3-09",
+          "k": "p",
+          "t": "¿cuánto cuesta?",
+          "pl": "ile to kosztuje?",
+          "hint": "«cuánto» to ile, «cuesta» to kosztuje"
+        },
+        {
+          "id": "es-u3-10",
+          "k": "p",
+          "t": "es muy caro",
+          "pl": "to jest bardzo drogie"
+        },
+        {
+          "id": "es-u3-11",
+          "k": "p",
+          "t": "es un buen precio",
+          "pl": "to dobra cena"
+        },
+        {
+          "id": "es-u3-12",
+          "k": "p",
+          "t": "mitad y mitad",
+          "pl": "pół na pół"
+        },
+        {
+          "id": "es-u3-13",
+          "k": "p",
+          "t": "pago con tarjeta",
+          "r": "pago kon tarheta",
+          "pl": "płacę kartą",
+          "hint": "j to ostre «ch»: «tarcheta»"
+        }
+      ]
+    },
+    {
+      "id": "es-u4",
+      "title": "Hotel i podróż",
+      "icon": "🏨",
+      "tip": "Słowa z końcówką -ción to polskie -cja (reservación, estación). Na «¿dónde está…?» (gdzie jest…?) pasuje prawie wszystko: hotel, taxi, aeropuerto. Pamiętaj, że «ll» to «j», a «j» to ostre «ch».",
+      "items": [
+        {
+          "id": "es-u4-01",
+          "k": "w",
+          "t": "hotel",
+          "r": "otel",
+          "pl": "hotel",
+          "hint": "h nieme: «otel»"
+        },
+        {
+          "id": "es-u4-02",
+          "k": "w",
+          "t": "habitación",
+          "r": "abitasjón",
+          "pl": "pokój",
+          "hint": "jak angielskie «habitation»; h nieme"
+        },
+        {
+          "id": "es-u4-03",
+          "k": "w",
+          "t": "llave",
+          "r": "jabe",
+          "pl": "klucz",
+          "hint": "ll to «j», v to «b»: «jabe»"
+        },
+        {
+          "id": "es-u4-04",
+          "k": "w",
+          "t": "aeropuerto",
+          "pl": "lotnisko",
+          "hint": "aero + puerto (port): lotniczy port"
+        },
+        {
+          "id": "es-u4-05",
+          "k": "w",
+          "t": "taxi",
+          "r": "taksi",
+          "pl": "taksówka"
+        },
+        {
+          "id": "es-u4-06",
+          "k": "w",
+          "t": "billete",
+          "r": "bijete",
+          "pl": "bilet",
+          "hint": "ll to «j»: «bijete»"
+        },
+        {
+          "id": "es-u4-07",
+          "k": "w",
+          "t": "calle",
+          "r": "kaje",
+          "pl": "ulica",
+          "hint": "ll to «j»: «kaje»"
+        },
+        {
+          "id": "es-u4-08",
+          "k": "w",
+          "t": "pasaporte",
+          "pl": "paszport",
+          "hint": "jak polski «paszport»"
+        },
+        {
+          "id": "es-u4-09",
+          "k": "p",
+          "t": "tengo una reserva",
+          "r": "tengo una reserba",
+          "pl": "mam rezerwację",
+          "hint": "jak angielskie «reservation»"
+        },
+        {
+          "id": "es-u4-10",
+          "k": "p",
+          "t": "¿dónde está el hotel?",
+          "r": "dónde está el otel",
+          "pl": "gdzie jest hotel?"
+        },
+        {
+          "id": "es-u4-11",
+          "k": "p",
+          "t": "al aeropuerto, por favor",
+          "pl": "na lotnisko, proszę"
+        },
+        {
+          "id": "es-u4-12",
+          "k": "p",
+          "t": "una noche",
+          "pl": "jedna noc",
+          "hint": "jak polska «noc», angielskie «night»"
+        },
+        {
+          "id": "es-u4-13",
+          "k": "p",
+          "t": "¿cuál es la contraseña del wifi?",
+          "r": "kual es la kontrasenja del łifi",
+          "pl": "jakie jest hasło do wifi?",
+          "hint": "ñ to polskie «ni»: «kontrasenja»"
+        }
+      ]
+    },
+    {
+      "id": "es-u5",
+      "title": "Jedzenie i kawa",
+      "icon": "☕",
+      "tip": "Rzeczowniki mają rodzaj: el (męski) i la (żeński). Zwykle -o to męski, -a to żeński (el pollo, la carne). Zamawiasz tak: «un café, por favor» (jedną kawę, proszę). Dużo słów zapamiętasz po angielsku.",
+      "items": [
+        {
+          "id": "es-u5-01",
+          "k": "w",
+          "t": "café",
+          "pl": "kawa",
+          "hint": "jak polska «kawa», angielskie «coffee»"
+        },
+        {
+          "id": "es-u5-02",
+          "k": "w",
+          "t": "agua",
+          "pl": "woda",
+          "hint": "jak «akwarium», «aqua»"
+        },
+        {
+          "id": "es-u5-03",
+          "k": "w",
+          "t": "carne",
+          "pl": "mięso",
+          "hint": "jak «karnivor» i «carnivore»"
+        },
+        {
+          "id": "es-u5-04",
+          "k": "w",
+          "t": "pollo",
+          "r": "pojo",
+          "pl": "kurczak",
+          "hint": "ll to «j»: «pojo»"
+        },
+        {
+          "id": "es-u5-05",
+          "k": "w",
+          "t": "arroz",
+          "r": "aros",
+          "pl": "ryż",
+          "hint": "rr to mocne, drżące «r»; z jak «s»"
+        },
+        {
+          "id": "es-u5-06",
+          "k": "w",
+          "t": "pan",
+          "pl": "chleb",
+          "hint": "jak francuskie «pain», włoskie «pane»"
+        },
+        {
+          "id": "es-u5-07",
+          "k": "w",
+          "t": "cerveza",
+          "r": "serbesa",
+          "pl": "piwo",
+          "hint": "v czytasz jak «b»; c przed e to «s»"
+        },
+        {
+          "id": "es-u5-08",
+          "k": "w",
+          "t": "cuenta",
+          "pl": "rachunek",
+          "hint": "jak angielskie «count», liczyć"
+        },
+        {
+          "id": "es-u5-09",
+          "k": "p",
+          "t": "un café, por favor",
+          "pl": "poproszę kawę"
+        },
+        {
+          "id": "es-u5-10",
+          "k": "p",
+          "t": "la cuenta, por favor",
+          "pl": "rachunek, proszę"
+        },
+        {
+          "id": "es-u5-11",
+          "k": "p",
+          "t": "sin azúcar",
+          "pl": "bez cukru",
+          "hint": "«azúcar» to cukier, jak «sukkar»"
+        },
+        {
+          "id": "es-u5-12",
+          "k": "p",
+          "t": "tengo hambre",
+          "r": "tengo ambre",
+          "pl": "jestem głodny",
+          "hint": "dosłownie «mam głód», h nieme"
+        },
+        {
+          "id": "es-u5-13",
+          "k": "p",
+          "t": "está muy bueno",
+          "r": "está mui bueno",
+          "pl": "to jest bardzo dobre",
+          "hint": "bueno jak «bonus»"
+        }
+      ]
+    },
+    {
+      "id": "es-u6",
+      "title": "Interesy",
+      "icon": "🤝",
+      "tip": "Biznesowe słowa to kuzyni polskich: oferta to oferta, cliente to klient, socio to wspólnik. Dla grzeczności mów «usted» do starszych, «tú» do kolegów. Czasownik «tener» (mieć) to klucz: tengo, tenemos.",
+      "items": [
+        {
+          "id": "es-u6-01",
+          "k": "w",
+          "t": "reunión",
+          "pl": "spotkanie",
+          "hint": "jak angielskie «reunion»"
+        },
+        {
+          "id": "es-u6-02",
+          "k": "w",
+          "t": "trato",
+          "pl": "umowa, ubicie interesu",
+          "hint": "jak angielskie «treaty»"
+        },
+        {
+          "id": "es-u6-03",
+          "k": "w",
+          "t": "cliente",
+          "pl": "klient",
+          "hint": "jak polskie «klient»"
+        },
+        {
+          "id": "es-u6-04",
+          "k": "w",
+          "t": "oferta",
+          "pl": "oferta",
+          "hint": "taka sama jak po polsku"
+        },
+        {
+          "id": "es-u6-05",
+          "k": "w",
+          "t": "beneficio",
+          "r": "benefisjo",
+          "pl": "zysk",
+          "hint": "jak angielskie «benefit»; c przed i to «s»"
+        },
+        {
+          "id": "es-u6-06",
+          "k": "w",
+          "t": "socio",
+          "r": "sosjo",
+          "pl": "wspólnik",
+          "hint": "jak polskie «socjalny», angielskie «associate»"
+        },
+        {
+          "id": "es-u6-07",
+          "k": "w",
+          "t": "plazo",
+          "r": "plaso",
+          "pl": "termin",
+          "hint": "z to jak «s»"
+        },
+        {
+          "id": "es-u6-08",
+          "k": "w",
+          "t": "pregunta",
+          "pl": "pytanie"
+        },
+        {
+          "id": "es-u6-09",
+          "k": "p",
+          "t": "hablemos ahora",
+          "r": "ablemos aora",
+          "pl": "porozmawiajmy teraz",
+          "hint": "h nieme w obu słowach"
+        },
+        {
+          "id": "es-u6-10",
+          "k": "p",
+          "t": "estoy de acuerdo",
+          "pl": "zgadzam się",
+          "hint": "dosłownie «jestem w zgodzie»"
+        },
+        {
+          "id": "es-u6-11",
+          "k": "p",
+          "t": "tengo una oferta",
+          "pl": "mam ofertę"
+        },
+        {
+          "id": "es-u6-12",
+          "k": "p",
+          "t": "tenemos un trato",
+          "pl": "mamy umowę"
+        },
+        {
+          "id": "es-u6-13",
+          "k": "p",
+          "t": "llámame mañana",
+          "r": "jamame manjana",
+          "pl": "zadzwoń do mnie jutro",
+          "hint": "ll to «j»; ñ to «ni»"
+        }
+      ]
+    },
+    {
+      "id": "es-u7",
+      "title": "Sport i trening",
+      "icon": "⚽",
+      "tip": "Futbol to «fútbol», a gol to gol, jak u nas. Czasowniki w liczbie mnogiej kończą się na -amos: ganamos (wygrywamy), hemos ganado (wygraliśmy). W wynikach liczysz: uno a cero to 1:0.",
+      "items": [
+        {
+          "id": "es-u7-01",
+          "k": "w",
+          "t": "partido",
+          "pl": "mecz",
+          "hint": "jak angielskie «party», uczestniczyć"
+        },
+        {
+          "id": "es-u7-02",
+          "k": "w",
+          "t": "equipo",
+          "r": "ekipo",
+          "pl": "drużyna",
+          "hint": "jak angielskie «equipment», ekipa"
+        },
+        {
+          "id": "es-u7-03",
+          "k": "w",
+          "t": "gol",
+          "pl": "gol",
+          "hint": "taki sam jak po polsku"
+        },
+        {
+          "id": "es-u7-04",
+          "k": "w",
+          "t": "ganar",
+          "pl": "wygrywać",
+          "hint": "jak angielskie «gain», zyskiwać"
+        },
+        {
+          "id": "es-u7-05",
+          "k": "w",
+          "t": "perder",
+          "pl": "przegrywać",
+          "hint": "jak angielskie «perdition», tracić"
+        },
+        {
+          "id": "es-u7-06",
+          "k": "w",
+          "t": "gimnasio",
+          "r": "himnasjo",
+          "pl": "siłownia",
+          "hint": "jak «gimnazjum»; g przed i to ostre «ch»"
+        },
+        {
+          "id": "es-u7-07",
+          "k": "w",
+          "t": "entrenamiento",
+          "pl": "trening",
+          "hint": "jak angielskie «training»"
+        },
+        {
+          "id": "es-u7-08",
+          "k": "w",
+          "t": "fuerte",
+          "pl": "silny",
+          "hint": "jak angielskie «fort», «force»"
+        },
+        {
+          "id": "es-u7-09",
+          "k": "p",
+          "t": "¿quién juega hoy?",
+          "r": "kjen chuega oj",
+          "pl": "kto gra dzisiaj?",
+          "hint": "qu to «k»; j ostre «ch»"
+        },
+        {
+          "id": "es-u7-10",
+          "k": "p",
+          "t": "hemos ganado",
+          "r": "emos ganado",
+          "pl": "wygraliśmy",
+          "hint": "h nieme"
+        },
+        {
+          "id": "es-u7-11",
+          "k": "p",
+          "t": "¿cuál es el resultado?",
+          "pl": "jaki jest wynik?",
+          "hint": "jak angielskie «result»"
+        },
+        {
+          "id": "es-u7-12",
+          "k": "p",
+          "t": "entreno todos los días",
+          "pl": "trenuję codziennie",
+          "hint": "dosłownie «wszystkie dni»"
+        },
+        {
+          "id": "es-u7-13",
+          "k": "p",
+          "t": "buena suerte",
+          "pl": "powodzenia",
+          "hint": "dosłownie «dobry los»"
+        }
+      ]
+    },
+    {
+      "id": "es-u8",
+      "title": "Czas i plany",
+      "icon": "🕒",
+      "tip": "Dni tygodnia kończą się na -es: lunes, martes, viernes, i piszesz je małą literą. Godzinę podajesz z «a las»: a las ocho (o ósmej). Dla godziny pierwszej: a la una. «Mañana» to jutro i rano.",
+      "items": [
+        {
+          "id": "es-u8-01",
+          "k": "w",
+          "t": "hoy",
+          "r": "oj",
+          "pl": "dzisiaj",
+          "hint": "h nieme: «oj»"
+        },
+        {
+          "id": "es-u8-02",
+          "k": "w",
+          "t": "mañana",
+          "r": "manjana",
+          "pl": "jutro",
+          "hint": "ñ to polskie «ni»"
+        },
+        {
+          "id": "es-u8-03",
+          "k": "w",
+          "t": "ahora",
+          "r": "aora",
+          "pl": "teraz",
+          "hint": "h nieme: «aora»"
+        },
+        {
+          "id": "es-u8-04",
+          "k": "w",
+          "t": "hora",
+          "r": "ora",
+          "pl": "godzina",
+          "hint": "jak angielskie «hour», polskie «ora»"
+        },
+        {
+          "id": "es-u8-05",
+          "k": "w",
+          "t": "semana",
+          "pl": "tydzień"
+        },
+        {
+          "id": "es-u8-06",
+          "k": "w",
+          "t": "cuándo",
+          "pl": "kiedy",
+          "hint": "jak angielskie «quando», włoskie «quando»"
+        },
+        {
+          "id": "es-u8-07",
+          "k": "w",
+          "t": "lunes",
+          "pl": "poniedziałek",
+          "hint": "jak «luna», dzień Księżyca"
+        },
+        {
+          "id": "es-u8-08",
+          "k": "w",
+          "t": "viernes",
+          "r": "bjernes",
+          "pl": "piątek",
+          "hint": "v to «b»; od Wenus (Venus)"
+        },
+        {
+          "id": "es-u8-09",
+          "k": "p",
+          "t": "hasta mañana",
+          "r": "asta manjana",
+          "pl": "do jutra",
+          "hint": "h nieme; ñ to «ni»"
+        },
+        {
+          "id": "es-u8-10",
+          "k": "p",
+          "t": "¿a qué hora?",
+          "r": "a ke ora",
+          "pl": "o której godzinie?",
+          "hint": "qu to «k»"
+        },
+        {
+          "id": "es-u8-11",
+          "k": "p",
+          "t": "no tengo tiempo",
+          "pl": "nie mam czasu"
+        },
+        {
+          "id": "es-u8-12",
+          "k": "p",
+          "t": "vamos ya",
+          "r": "bamos ja",
+          "pl": "chodźmy już",
+          "hint": "v to «b»; y to «j»"
+        },
+        {
+          "id": "es-u8-13",
+          "k": "p",
+          "t": "a las ocho",
+          "pl": "o ósmej",
+          "hint": "ocho: ch jak polskie «cz»"
+        }
+      ]
+    }
+  ]
+}

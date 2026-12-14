@@ -1,0 +1,1202 @@
+{
+  "code": "ru",
+  "name": "Rosyjski",
+  "native": "Русский",
+  "tts": "ru-RU",
+  "rtl": false,
+  "effort": 1,
+  "pitch": "Rosyjski jest najszybszy dla Polaka: wspólne słownictwo słowiańskie i podobna gramatyka, a cyrylicę opanujesz w jeden wieczór.",
+  "mascot": {
+    "t": "ворон",
+    "r": "worón"
+  },
+  "cheer": [
+    {
+      "t": "Давай!",
+      "pl": "Dawaj!"
+    },
+    {
+      "t": "Молодец!",
+      "pl": "Brawo!"
+    },
+    {
+      "t": "Отлично!",
+      "pl": "Znakomicie!"
+    },
+    {
+      "t": "Так держать!",
+      "pl": "Tak trzymać!"
+    }
+  ],
+  "units": [
+    {
+      "id": "ru-u1",
+      "title": "Litery 1: znajome i podstępne",
+      "icon": "🔤",
+      "tip": "А К М О Т czytasz po polsku. Pułapka: В = w, Н = n, Р = r, С = s, У = u. Literę Е czytasz «je», nie «e».",
+      "items": [
+        {
+          "id": "ru-u1-01",
+          "k": "l",
+          "t": "а",
+          "r": "a",
+          "pl": "a",
+          "hint": "jak polskie a"
+        },
+        {
+          "id": "ru-u1-02",
+          "k": "l",
+          "t": "к",
+          "r": "k",
+          "pl": "k",
+          "hint": "jak polskie k"
+        },
+        {
+          "id": "ru-u1-03",
+          "k": "l",
+          "t": "м",
+          "r": "m",
+          "pl": "m",
+          "hint": "jak polskie m"
+        },
+        {
+          "id": "ru-u1-04",
+          "k": "l",
+          "t": "о",
+          "r": "o",
+          "pl": "o",
+          "hint": "jak polskie o (bez akcentu czyta się jak a)"
+        },
+        {
+          "id": "ru-u1-05",
+          "k": "l",
+          "t": "т",
+          "r": "t",
+          "pl": "t",
+          "hint": "jak polskie t"
+        },
+        {
+          "id": "ru-u1-06",
+          "k": "l",
+          "t": "е",
+          "r": "je",
+          "pl": "je",
+          "hint": "uwaga: nie «e», tylko «je» jak w «jeść»"
+        },
+        {
+          "id": "ru-u1-07",
+          "k": "l",
+          "t": "с",
+          "r": "s",
+          "pl": "s",
+          "hint": "wygląda jak C, czyta się s"
+        },
+        {
+          "id": "ru-u1-08",
+          "k": "l",
+          "t": "в",
+          "r": "w",
+          "pl": "w",
+          "hint": "wygląda jak B, czyta się w"
+        },
+        {
+          "id": "ru-u1-09",
+          "k": "l",
+          "t": "н",
+          "r": "n",
+          "pl": "n",
+          "hint": "wygląda jak H, czyta się n"
+        },
+        {
+          "id": "ru-u1-10",
+          "k": "l",
+          "t": "р",
+          "r": "r",
+          "pl": "r",
+          "hint": "wygląda jak P, czyta się r"
+        },
+        {
+          "id": "ru-u1-11",
+          "k": "l",
+          "t": "у",
+          "r": "u",
+          "pl": "u",
+          "hint": "wygląda jak y, czyta się u"
+        }
+      ]
+    },
+    {
+      "id": "ru-u2",
+      "title": "Litery 2: prawie jak po polsku",
+      "icon": "🔡",
+      "tip": "Б Д З П Ф to nasze b d z p f. Г = g, Х = ch, Й = krótkie j, И = i, Э = e. Л brzmi jak ł lub (przed i, e) jak l.",
+      "items": [
+        {
+          "id": "ru-u2-01",
+          "k": "l",
+          "t": "б",
+          "r": "b",
+          "pl": "b",
+          "hint": "jak szóstka 6 — «b»"
+        },
+        {
+          "id": "ru-u2-02",
+          "k": "l",
+          "t": "г",
+          "r": "g",
+          "pl": "g",
+          "hint": "jak odwrócone L — «g»"
+        },
+        {
+          "id": "ru-u2-03",
+          "k": "l",
+          "t": "д",
+          "r": "d",
+          "pl": "d",
+          "hint": "jak domek — «d»"
+        },
+        {
+          "id": "ru-u2-04",
+          "k": "l",
+          "t": "з",
+          "r": "z",
+          "pl": "z",
+          "hint": "jak cyfra 3 — «z»"
+        },
+        {
+          "id": "ru-u2-05",
+          "k": "l",
+          "t": "и",
+          "r": "i",
+          "pl": "i",
+          "hint": "jak odwrócone N — «i»"
+        },
+        {
+          "id": "ru-u2-06",
+          "k": "l",
+          "t": "й",
+          "r": "j",
+          "pl": "j",
+          "hint": "i z daszkiem = krótkie «j»"
+        },
+        {
+          "id": "ru-u2-07",
+          "k": "l",
+          "t": "л",
+          "r": "ł",
+          "pl": "ł / l",
+          "hint": "jak daszek Λ; przed i, e, ь miękkie «l»"
+        },
+        {
+          "id": "ru-u2-08",
+          "k": "l",
+          "t": "п",
+          "r": "p",
+          "pl": "p",
+          "hint": "jak brama — «p»"
+        },
+        {
+          "id": "ru-u2-09",
+          "k": "l",
+          "t": "ф",
+          "r": "f",
+          "pl": "f",
+          "hint": "jak polskie f"
+        },
+        {
+          "id": "ru-u2-10",
+          "k": "l",
+          "t": "х",
+          "r": "ch",
+          "pl": "ch",
+          "hint": "wygląda jak X, czyta się ch"
+        },
+        {
+          "id": "ru-u2-11",
+          "k": "l",
+          "t": "э",
+          "r": "e",
+          "pl": "e",
+          "hint": "jak odwrócone E — zwykłe «e»"
+        }
+      ]
+    },
+    {
+      "id": "ru-u3",
+      "title": "Litery 3: szeleszczące i spółka",
+      "icon": "🔠",
+      "tip": "Szeleszczące znasz: Ж = ż, Ш = sz, Ч = cz, Щ = szcz, Ц = c. Ы to nasze y. Ю Я Ё = ju ja jo. Ь zmiękcza, Ъ rozdziela.",
+      "items": [
+        {
+          "id": "ru-u3-01",
+          "k": "l",
+          "t": "ж",
+          "r": "ż",
+          "pl": "ż",
+          "hint": "jak chrząszcz o sześciu nóżkach — «ż»"
+        },
+        {
+          "id": "ru-u3-02",
+          "k": "l",
+          "t": "ш",
+          "r": "sz",
+          "pl": "sz",
+          "hint": "trzy kreski — «sz»"
+        },
+        {
+          "id": "ru-u3-03",
+          "k": "l",
+          "t": "ч",
+          "r": "cz",
+          "pl": "cz",
+          "hint": "jak krzesełko — «cz»"
+        },
+        {
+          "id": "ru-u3-04",
+          "k": "l",
+          "t": "щ",
+          "r": "szcz",
+          "pl": "szcz",
+          "hint": "ш z ogonkiem — długie «szcz»"
+        },
+        {
+          "id": "ru-u3-05",
+          "k": "l",
+          "t": "ц",
+          "r": "c",
+          "pl": "c",
+          "hint": "jak polskie c, z ogonkiem"
+        },
+        {
+          "id": "ru-u3-06",
+          "k": "l",
+          "t": "ы",
+          "r": "y",
+          "pl": "y",
+          "hint": "nasze polskie y; nigdy po miękkiej"
+        },
+        {
+          "id": "ru-u3-07",
+          "k": "l",
+          "t": "ь",
+          "r": "mjagkij znak",
+          "pl": "znak miękki (zmiękcza)",
+          "hint": "sam nie brzmi, zmiękcza poprzednią literę"
+        },
+        {
+          "id": "ru-u3-08",
+          "k": "l",
+          "t": "ъ",
+          "r": "twiordyj znak",
+          "pl": "znak twardy (rozdziela)",
+          "hint": "sam nie brzmi, rozdziela głoski"
+        },
+        {
+          "id": "ru-u3-09",
+          "k": "l",
+          "t": "ю",
+          "r": "ju",
+          "pl": "ju",
+          "hint": "jak polskie ju: «jubileusz»"
+        },
+        {
+          "id": "ru-u3-10",
+          "k": "l",
+          "t": "я",
+          "r": "ja",
+          "pl": "ja",
+          "hint": "odwrócone R — czyta się «ja»"
+        },
+        {
+          "id": "ru-u3-11",
+          "k": "l",
+          "t": "ё",
+          "r": "jo",
+          "pl": "jo",
+          "hint": "е z dwiema kropkami = zawsze «jo»"
+        }
+      ]
+    },
+    {
+      "id": "ru-u4",
+      "title": "Pierwszy kontakt",
+      "icon": "👋",
+      "tip": "Nieakcentowane «o» brzmi jak «a»: спасибо = spasíba, хорошо = charaszó. W «здравствуйте» pierwsze в znika: zdrástwujtie. Akcent zaznaczamy akutem.",
+      "items": [
+        {
+          "id": "ru-u4-01",
+          "k": "w",
+          "t": "привет",
+          "r": "priwiét",
+          "pl": "cześć",
+          "hint": "jak polskie «przywitać»"
+        },
+        {
+          "id": "ru-u4-02",
+          "k": "w",
+          "t": "здравствуйте",
+          "r": "zdrástwujtie",
+          "pl": "dzień dobry (formalnie)",
+          "hint": "pierwsze в nie brzmi: «zdrástwujtie»"
+        },
+        {
+          "id": "ru-u4-03",
+          "k": "w",
+          "t": "пока",
+          "r": "paká",
+          "pl": "na razie"
+        },
+        {
+          "id": "ru-u4-04",
+          "k": "w",
+          "t": "да",
+          "r": "da",
+          "pl": "tak"
+        },
+        {
+          "id": "ru-u4-05",
+          "k": "w",
+          "t": "нет",
+          "r": "niet",
+          "pl": "nie",
+          "hint": "jak polskie «nie» + t"
+        },
+        {
+          "id": "ru-u4-06",
+          "k": "w",
+          "t": "спасибо",
+          "r": "spasíba",
+          "pl": "dziękuję",
+          "hint": "z dawnego «spasi Bóg» (Bóg zbaw)"
+        },
+        {
+          "id": "ru-u4-07",
+          "k": "w",
+          "t": "пожалуйста",
+          "r": "pażáłsta",
+          "pl": "proszę",
+          "hint": "brzmi jak «pożałujesz», znaczy «proszę»"
+        },
+        {
+          "id": "ru-u4-08",
+          "k": "w",
+          "t": "извините",
+          "r": "izwinítie",
+          "pl": "przepraszam (formalnie)",
+          "hint": "jak polskie «winić»: wybacz moją winę"
+        },
+        {
+          "id": "ru-u4-09",
+          "k": "p",
+          "t": "очень приятно",
+          "r": "óczin priátna",
+          "pl": "miło mi",
+          "hint": "приятно ~ «przyjemnie»"
+        },
+        {
+          "id": "ru-u4-10",
+          "k": "p",
+          "t": "как дела?",
+          "r": "kak diełá",
+          "pl": "co słychać?"
+        },
+        {
+          "id": "ru-u4-11",
+          "k": "p",
+          "t": "хорошо, спасибо",
+          "r": "charaszó, spasíba",
+          "pl": "dobrze, dziękuję"
+        },
+        {
+          "id": "ru-u4-12",
+          "k": "p",
+          "t": "я не понимаю",
+          "r": "ja nie panimáju",
+          "pl": "nie rozumiem",
+          "hint": "понимать ~ «pojmować»"
+        },
+        {
+          "id": "ru-u4-13",
+          "k": "p",
+          "t": "вы говорите по-английски?",
+          "r": "wy gawaríte pa-anglijski",
+          "pl": "czy mówi pan po angielsku?",
+          "hint": "говорить ~ «gwarzyć»"
+        }
+      ]
+    },
+    {
+      "id": "ru-u5",
+      "title": "Kim jestem",
+      "icon": "🙋",
+      "tip": "Po rosyjsku nie ma «jestem»: «я поляк» to dosłownie «ja Polak». Po «из» rzeczownik idzie w dopełniaczu jak po polsku: из Польши = z Polski.",
+      "items": [
+        {
+          "id": "ru-u5-01",
+          "k": "w",
+          "t": "он",
+          "r": "on",
+          "pl": "on",
+          "hint": "brzmi tak samo jak polskie «on»"
+        },
+        {
+          "id": "ru-u5-02",
+          "k": "w",
+          "t": "она",
+          "r": "aná",
+          "pl": "ona",
+          "hint": "jak polskie «ona», ale akcent na końcu: aná"
+        },
+        {
+          "id": "ru-u5-03",
+          "k": "w",
+          "t": "имя",
+          "r": "ímja",
+          "pl": "imię",
+          "hint": "jak polskie «imię»"
+        },
+        {
+          "id": "ru-u5-04",
+          "k": "w",
+          "t": "друг",
+          "r": "druk",
+          "pl": "przyjaciel",
+          "hint": "uwaga: czyta się «druk» (g na końcu = k)"
+        },
+        {
+          "id": "ru-u5-05",
+          "k": "w",
+          "t": "Польша",
+          "r": "pólsza",
+          "pl": "Polska",
+          "hint": "pisze się Польша, czyta «pólsza»"
+        },
+        {
+          "id": "ru-u5-06",
+          "k": "w",
+          "t": "поляк",
+          "r": "paliák",
+          "pl": "Polak",
+          "hint": "jak polskie «Polak»; kobieta: полька"
+        },
+        {
+          "id": "ru-u5-07",
+          "k": "w",
+          "t": "работа",
+          "r": "rabóta",
+          "pl": "praca",
+          "hint": "jak polskie «robota»"
+        },
+        {
+          "id": "ru-u5-08",
+          "k": "w",
+          "t": "компания",
+          "r": "kampánija",
+          "pl": "firma",
+          "hint": "jak polskie «kompania»"
+        },
+        {
+          "id": "ru-u5-09",
+          "k": "p",
+          "t": "меня зовут Адам",
+          "r": "miniá zawút Adám",
+          "pl": "mam na imię Adam",
+          "hint": "зовут ~ «zwą»: «mnie zwą»"
+        },
+        {
+          "id": "ru-u5-10",
+          "k": "p",
+          "t": "я из Польши",
+          "r": "ja iz pólszy",
+          "pl": "jestem z Polski"
+        },
+        {
+          "id": "ru-u5-11",
+          "k": "p",
+          "t": "я руковожу компанией",
+          "r": "ja rukaważú kampánijej",
+          "pl": "prowadzę firmę",
+          "hint": "руководить ~ «kierować»"
+        },
+        {
+          "id": "ru-u5-12",
+          "k": "p",
+          "t": "я работаю в продажах",
+          "r": "ja rabótaju f pradážach",
+          "pl": "pracuję w sprzedaży",
+          "hint": "продажа ~ «prodaż»"
+        },
+        {
+          "id": "ru-u5-13",
+          "k": "p",
+          "t": "а вы?",
+          "r": "a wy",
+          "pl": "a pan?"
+        }
+      ]
+    },
+    {
+      "id": "ru-u6",
+      "title": "Liczby i pieniądze",
+      "icon": "💰",
+      "tip": "Liczby bliskie polskim: два = dwa, три = trzy, сто = sto. Miękkie ь na końcu daje nasze ć: пять = piać, десять = diesiać.",
+      "items": [
+        {
+          "id": "ru-u6-01",
+          "k": "w",
+          "t": "один",
+          "r": "adín",
+          "pl": "jeden"
+        },
+        {
+          "id": "ru-u6-02",
+          "k": "w",
+          "t": "два",
+          "r": "dwa",
+          "pl": "dwa",
+          "hint": "brzmi jak po polsku"
+        },
+        {
+          "id": "ru-u6-03",
+          "k": "w",
+          "t": "три",
+          "r": "tri",
+          "pl": "trzy",
+          "hint": "jak polskie «trzy»"
+        },
+        {
+          "id": "ru-u6-04",
+          "k": "w",
+          "t": "пять",
+          "r": "piać",
+          "pl": "pięć",
+          "hint": "jak polskie «pięć»"
+        },
+        {
+          "id": "ru-u6-05",
+          "k": "w",
+          "t": "десять",
+          "r": "diesiać",
+          "pl": "dziesięć",
+          "hint": "jak polskie «dziesięć»"
+        },
+        {
+          "id": "ru-u6-06",
+          "k": "w",
+          "t": "сто",
+          "r": "sto",
+          "pl": "sto",
+          "hint": "identycznie jak po polsku"
+        },
+        {
+          "id": "ru-u6-07",
+          "k": "w",
+          "t": "деньги",
+          "r": "dieńgi",
+          "pl": "pieniądze",
+          "hint": "uwaga: «деньги» to zawsze liczba mnoga"
+        },
+        {
+          "id": "ru-u6-08",
+          "k": "w",
+          "t": "цена",
+          "r": "cená",
+          "pl": "cena",
+          "hint": "jak polskie «cena»"
+        },
+        {
+          "id": "ru-u6-09",
+          "k": "p",
+          "t": "сколько стоит?",
+          "r": "skólka stóit",
+          "pl": "ile to kosztuje?",
+          "hint": "сколько ~ «skolko» = ile"
+        },
+        {
+          "id": "ru-u6-10",
+          "k": "p",
+          "t": "слишком дорого",
+          "r": "slíszkam dóraga",
+          "pl": "za drogo",
+          "hint": "дорого ~ «drogo»"
+        },
+        {
+          "id": "ru-u6-11",
+          "k": "p",
+          "t": "это хорошая цена",
+          "r": "éta charószaja cená",
+          "pl": "to dobra cena"
+        },
+        {
+          "id": "ru-u6-12",
+          "k": "p",
+          "t": "делим пополам",
+          "r": "diélim papałám",
+          "pl": "dzielimy pół na pół",
+          "hint": "делить ~ «dzielić»"
+        },
+        {
+          "id": "ru-u6-13",
+          "k": "p",
+          "t": "я заплачу картой",
+          "r": "ja zapłaczú kártaj",
+          "pl": "zapłacę kartą",
+          "hint": "карта ~ «karta», po -ой = kartą"
+        }
+      ]
+    },
+    {
+      "id": "ru-u7",
+      "title": "Hotel i podróż",
+      "icon": "🏨",
+      "tip": "Wiele słów to międzynarodówki: отель, такси, паспорт, билет. Kierunek «do/na» to в lub на + biernik: в аэропорт, на ночь.",
+      "items": [
+        {
+          "id": "ru-u7-01",
+          "k": "w",
+          "t": "отель",
+          "r": "atiél",
+          "pl": "hotel",
+          "hint": "jak „hotel”, ale bez h: «atiel»"
+        },
+        {
+          "id": "ru-u7-02",
+          "k": "w",
+          "t": "номер",
+          "r": "nómier",
+          "pl": "pokój",
+          "hint": "uwaga: «номер» = pokój hotelowy i numer"
+        },
+        {
+          "id": "ru-u7-03",
+          "k": "w",
+          "t": "ключ",
+          "r": "kliucz",
+          "pl": "klucz",
+          "hint": "prawie jak polski «klucz»!"
+        },
+        {
+          "id": "ru-u7-04",
+          "k": "w",
+          "t": "аэропорт",
+          "r": "ajerapórt",
+          "pl": "lotnisko",
+          "hint": "jak «aeroport»"
+        },
+        {
+          "id": "ru-u7-05",
+          "k": "w",
+          "t": "такси",
+          "r": "taksí",
+          "pl": "taksówka",
+          "hint": "jak „taxi”"
+        },
+        {
+          "id": "ru-u7-06",
+          "k": "w",
+          "t": "билет",
+          "r": "bilét",
+          "pl": "bilet",
+          "hint": "jak polskie «bilet»"
+        },
+        {
+          "id": "ru-u7-07",
+          "k": "w",
+          "t": "улица",
+          "r": "úlica",
+          "pl": "ulica",
+          "hint": "jak polskie «ulica»"
+        },
+        {
+          "id": "ru-u7-08",
+          "k": "w",
+          "t": "паспорт",
+          "r": "páspart",
+          "pl": "paszport",
+          "hint": "jak polski paszport, ale -spart"
+        },
+        {
+          "id": "ru-u7-09",
+          "k": "p",
+          "t": "у меня есть бронь",
+          "r": "u miniá jest bron",
+          "pl": "mam rezerwację",
+          "hint": "бронь ~ «brońmy miejsca»"
+        },
+        {
+          "id": "ru-u7-10",
+          "k": "p",
+          "t": "где отель?",
+          "r": "gdie atiél",
+          "pl": "gdzie jest hotel?",
+          "hint": "где ~ «gdzie»"
+        },
+        {
+          "id": "ru-u7-11",
+          "k": "p",
+          "t": "в аэропорт, пожалуйста",
+          "r": "w ajerapórt, pażáłsta",
+          "pl": "na lotnisko, proszę"
+        },
+        {
+          "id": "ru-u7-12",
+          "k": "p",
+          "t": "на одну ночь",
+          "r": "na adnú nocz",
+          "pl": "na jedną noc",
+          "hint": "ночь ~ «noc»"
+        },
+        {
+          "id": "ru-u7-13",
+          "k": "p",
+          "t": "какой пароль от Wi-Fi?",
+          "r": "kakój paról at wajfáj",
+          "pl": "jakie jest hasło do Wi-Fi?",
+          "hint": "пароль ~ «parol»"
+        }
+      ]
+    },
+    {
+      "id": "ru-u8",
+      "title": "Jedzenie i kawa",
+      "icon": "☕",
+      "tip": "Uwaga na rodzaj: кофе jest rodzaju męskiego. «Bez» to без + dopełniacz: без сахара = bez cukru, jak po polsku.",
+      "items": [
+        {
+          "id": "ru-u8-01",
+          "k": "w",
+          "t": "кофе",
+          "r": "kófie",
+          "pl": "kawa",
+          "hint": "jak „coffee”"
+        },
+        {
+          "id": "ru-u8-02",
+          "k": "w",
+          "t": "вода",
+          "r": "wadá",
+          "pl": "woda",
+          "hint": "jak polskie «woda»"
+        },
+        {
+          "id": "ru-u8-03",
+          "k": "w",
+          "t": "мясо",
+          "r": "miása",
+          "pl": "mięso",
+          "hint": "jak polskie «mięso»"
+        },
+        {
+          "id": "ru-u8-04",
+          "k": "w",
+          "t": "курица",
+          "r": "kúrica",
+          "pl": "kurczak",
+          "hint": "od «kura»"
+        },
+        {
+          "id": "ru-u8-05",
+          "k": "w",
+          "t": "рис",
+          "r": "ris",
+          "pl": "ryż",
+          "hint": "jak ang. rice"
+        },
+        {
+          "id": "ru-u8-06",
+          "k": "w",
+          "t": "хлеб",
+          "r": "chlieb",
+          "pl": "chleb",
+          "hint": "jak polski chleb, miękkie «e»"
+        },
+        {
+          "id": "ru-u8-07",
+          "k": "w",
+          "t": "пиво",
+          "r": "píwa",
+          "pl": "piwo",
+          "hint": "jak polskie «piwo»"
+        },
+        {
+          "id": "ru-u8-08",
+          "k": "w",
+          "t": "счёт",
+          "r": "szczot",
+          "pl": "rachunek",
+          "hint": "сч czytamy jak «szcz»"
+        },
+        {
+          "id": "ru-u8-09",
+          "k": "p",
+          "t": "кофе, пожалуйста",
+          "r": "kófie, pażáłsta",
+          "pl": "kawę, proszę"
+        },
+        {
+          "id": "ru-u8-10",
+          "k": "p",
+          "t": "счёт, пожалуйста",
+          "r": "szczot, pażáłsta",
+          "pl": "rachunek, proszę"
+        },
+        {
+          "id": "ru-u8-11",
+          "k": "p",
+          "t": "без сахара",
+          "r": "bies sáchara",
+          "pl": "bez cukru",
+          "hint": "uwaga: sacharyna = cukier"
+        },
+        {
+          "id": "ru-u8-12",
+          "k": "p",
+          "t": "я голоден",
+          "r": "ja góładen",
+          "pl": "jestem głodny",
+          "hint": "голоден ~ «głód»"
+        },
+        {
+          "id": "ru-u8-13",
+          "k": "p",
+          "t": "очень вкусно",
+          "r": "óczin fkúsna",
+          "pl": "bardzo smaczne",
+          "hint": "вкус ~ «smak»"
+        }
+      ]
+    },
+    {
+      "id": "ru-u9",
+      "title": "Interesy",
+      "icon": "🤝",
+      "tip": "Biznes brzmi znajomo: клиент, партнёр, компания. Uwaga: срок to termin, а предложение to oferta (i też «zdanie»).",
+      "items": [
+        {
+          "id": "ru-u9-01",
+          "k": "w",
+          "t": "встреча",
+          "r": "fstriécza",
+          "pl": "spotkanie",
+          "hint": "встретить ~ «spotkać»"
+        },
+        {
+          "id": "ru-u9-02",
+          "k": "w",
+          "t": "договор",
+          "r": "dagawór",
+          "pl": "umowa (kontrakt)",
+          "hint": "договор ~ «dogadać się»"
+        },
+        {
+          "id": "ru-u9-03",
+          "k": "w",
+          "t": "клиент",
+          "r": "kliént",
+          "pl": "klient",
+          "hint": "jak polskie «klient»"
+        },
+        {
+          "id": "ru-u9-04",
+          "k": "w",
+          "t": "предложение",
+          "r": "pridlażénije",
+          "pl": "oferta",
+          "hint": "предлагать ~ «proponować»"
+        },
+        {
+          "id": "ru-u9-05",
+          "k": "w",
+          "t": "прибыль",
+          "r": "príbył",
+          "pl": "zysk",
+          "hint": "jak „przybyło”"
+        },
+        {
+          "id": "ru-u9-06",
+          "k": "w",
+          "t": "партнёр",
+          "r": "partniór",
+          "pl": "partner",
+          "hint": "jak polskie «partner»"
+        },
+        {
+          "id": "ru-u9-07",
+          "k": "w",
+          "t": "срок",
+          "r": "srok",
+          "pl": "termin",
+          "hint": "uwaga: nie «sroka», tylko termin"
+        },
+        {
+          "id": "ru-u9-08",
+          "k": "w",
+          "t": "вопрос",
+          "r": "waprós",
+          "pl": "pytanie",
+          "hint": "вопрос ~ «wopros»"
+        },
+        {
+          "id": "ru-u9-09",
+          "k": "p",
+          "t": "давайте поговорим",
+          "r": "dawájtie pagawarím",
+          "pl": "porozmawiajmy",
+          "hint": "говорить ~ «gwarzyć»"
+        },
+        {
+          "id": "ru-u9-10",
+          "k": "p",
+          "t": "я согласен",
+          "r": "ja saglásien",
+          "pl": "zgadzam się",
+          "hint": "согласен ~ «zgodny»"
+        },
+        {
+          "id": "ru-u9-11",
+          "k": "p",
+          "t": "у меня есть предложение",
+          "r": "u miniá jest pridlażénije",
+          "pl": "mam ofertę"
+        },
+        {
+          "id": "ru-u9-12",
+          "k": "p",
+          "t": "у нас сделка",
+          "r": "u nas zdiełka",
+          "pl": "mamy deal",
+          "hint": "сделка ~ «zrobione»"
+        },
+        {
+          "id": "ru-u9-13",
+          "k": "p",
+          "t": "позвоните мне завтра",
+          "r": "pazwanítie mnie záftra",
+          "pl": "zadzwoń do mnie jutro",
+          "hint": "звонить ~ «dzwonić»"
+        }
+      ]
+    },
+    {
+      "id": "ru-u10",
+      "title": "Sport i trening",
+      "icon": "⚽",
+      "tip": "Słowa матч, гол, команда są międzynarodowe. Czas przeszły kończy się na -л- jak polskie «graliśmy»: мы выиграли = wygraliśmy.",
+      "items": [
+        {
+          "id": "ru-u10-01",
+          "k": "w",
+          "t": "матч",
+          "r": "matcz",
+          "pl": "mecz",
+          "hint": "jak „match”"
+        },
+        {
+          "id": "ru-u10-02",
+          "k": "w",
+          "t": "команда",
+          "r": "kamánda",
+          "pl": "drużyna",
+          "hint": "jak polskie «komenda»"
+        },
+        {
+          "id": "ru-u10-03",
+          "k": "w",
+          "t": "гол",
+          "r": "gol",
+          "pl": "gol",
+          "hint": "tak samo jak po polsku"
+        },
+        {
+          "id": "ru-u10-04",
+          "k": "w",
+          "t": "победа",
+          "r": "pabiéda",
+          "pl": "zwycięstwo"
+        },
+        {
+          "id": "ru-u10-05",
+          "k": "w",
+          "t": "проигрыш",
+          "r": "próigrysz",
+          "pl": "porażka",
+          "hint": "про + игра: przegrana"
+        },
+        {
+          "id": "ru-u10-06",
+          "k": "w",
+          "t": "спортзал",
+          "r": "spartzáł",
+          "pl": "siłownia",
+          "hint": "спорт + зал"
+        },
+        {
+          "id": "ru-u10-07",
+          "k": "w",
+          "t": "тренировка",
+          "r": "triniróftka",
+          "pl": "trening",
+          "hint": "jak polski «trening»"
+        },
+        {
+          "id": "ru-u10-08",
+          "k": "w",
+          "t": "сильный",
+          "r": "síłnyj",
+          "pl": "silny",
+          "hint": "jak polskie «silny»"
+        },
+        {
+          "id": "ru-u10-09",
+          "k": "p",
+          "t": "кто сегодня играет?",
+          "r": "kto siewódnia igrájet",
+          "pl": "kto dziś gra?",
+          "hint": "играть ~ «grać»"
+        },
+        {
+          "id": "ru-u10-10",
+          "k": "p",
+          "t": "мы выиграли",
+          "r": "my wýigrali",
+          "pl": "wygraliśmy"
+        },
+        {
+          "id": "ru-u10-11",
+          "k": "p",
+          "t": "какой счёт?",
+          "r": "kakój szczot",
+          "pl": "jaki jest wynik?",
+          "hint": "счёт to też «wynik»"
+        },
+        {
+          "id": "ru-u10-12",
+          "k": "p",
+          "t": "я тренируюсь каждый день",
+          "r": "ja trienirújus każdyj dzień",
+          "pl": "trenuję codziennie",
+          "hint": "каждый ~ «każdy»"
+        },
+        {
+          "id": "ru-u10-13",
+          "k": "p",
+          "t": "желаю удачи",
+          "r": "żełáju udáczi",
+          "pl": "życzę powodzenia",
+          "hint": "желать ~ «życzyć»"
+        }
+      ]
+    },
+    {
+      "id": "ru-u11",
+      "title": "Czas i plany",
+      "icon": "⏰",
+      "tip": "Uwaga na fałszywych przyjaciół: час to godzina, а неделя to tydzień. W сегодня г czytamy jak «w»: siewódnia.",
+      "items": [
+        {
+          "id": "ru-u11-01",
+          "k": "w",
+          "t": "сегодня",
+          "r": "siewódnia",
+          "pl": "dziś",
+          "hint": "г czyta się «w»: siewódnia"
+        },
+        {
+          "id": "ru-u11-02",
+          "k": "w",
+          "t": "завтра",
+          "r": "záftra",
+          "pl": "jutro",
+          "hint": "в na końcu = f"
+        },
+        {
+          "id": "ru-u11-03",
+          "k": "w",
+          "t": "сейчас",
+          "r": "sijczás",
+          "pl": "teraz",
+          "hint": "сей ~ «ten», час: właśnie ta godzina"
+        },
+        {
+          "id": "ru-u11-04",
+          "k": "w",
+          "t": "час",
+          "r": "czas",
+          "pl": "godzina",
+          "hint": "uwaga: fałszywy przyjaciel — «czas», a znaczy godzina"
+        },
+        {
+          "id": "ru-u11-05",
+          "k": "w",
+          "t": "неделя",
+          "r": "niediélja",
+          "pl": "tydzień",
+          "hint": "uwaga: fałszywy przyjaciel — niedziela to воскресенье"
+        },
+        {
+          "id": "ru-u11-06",
+          "k": "w",
+          "t": "когда",
+          "r": "kagdá",
+          "pl": "kiedy",
+          "hint": "jak polskie «kiedy»"
+        },
+        {
+          "id": "ru-u11-07",
+          "k": "w",
+          "t": "понедельник",
+          "r": "panidiélnik",
+          "pl": "poniedziałek",
+          "hint": "jak «poniedziałek» (po niedzieli)"
+        },
+        {
+          "id": "ru-u11-08",
+          "k": "w",
+          "t": "пятница",
+          "r": "piátnica",
+          "pl": "piątek",
+          "hint": "od «пять» (pięć): piątek"
+        },
+        {
+          "id": "ru-u11-09",
+          "k": "p",
+          "t": "до завтра",
+          "r": "da záftra",
+          "pl": "do jutra",
+          "hint": "до ~ «do»"
+        },
+        {
+          "id": "ru-u11-10",
+          "k": "p",
+          "t": "во сколько?",
+          "r": "wa skólka",
+          "pl": "o której?",
+          "hint": "сколько ~ «skolko» = ile"
+        },
+        {
+          "id": "ru-u11-11",
+          "k": "p",
+          "t": "у меня нет времени",
+          "r": "u miniá niet wriémieni",
+          "pl": "nie mam czasu",
+          "hint": "время ~ «wremia» = czas"
+        },
+        {
+          "id": "ru-u11-12",
+          "k": "p",
+          "t": "давайте пойдём",
+          "r": "dawájtie pajdióm",
+          "pl": "chodźmy"
+        },
+        {
+          "id": "ru-u11-13",
+          "k": "p",
+          "t": "в восемь часов",
+          "r": "w wósiem' czasóf",
+          "pl": "o ósmej",
+          "hint": "восемь ~ «osiem»"
+        }
+      ]
+    }
+  ]
+}

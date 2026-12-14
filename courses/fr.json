@@ -1,0 +1,186 @@
+{
+  "code": "fr",
+  "name": "Francuski",
+  "native": "Français",
+  "tts": "fr-FR",
+  "rtl": false,
+  "effort": 3,
+  "pitch": "Francuski pisze się jedno, a czyta drugie, ale tysiące słów znasz już z polskiego i angielskiego (kontrakt, partner, ekipa) — wystarczy poznać wymowę, a nosówki to nasze ą i ę.",
+  "mascot": { "t": "corbeau", "r": "korbo" },
+  "cheer": [
+    { "t": "Allons-y!", "pl": "Dawaj!" },
+    { "t": "Très bien!", "pl": "Bardzo dobrze!" },
+    { "t": "C'est ça!", "pl": "O to chodzi!" },
+    { "t": "Bravo!", "pl": "Brawo!" }
+  ],
+  "units": [
+    {
+      "id": "fr-u1",
+      "title": "Pierwszy kontakt",
+      "icon": "👋",
+      "tip": "Francuskie samogłoski nosowe to nasze ą i ę: «bon» czytasz «bą». Końcowe -s, -t, -d, -x zwykle są nieme (merci, trois), a akcent pada zawsze na ostatnią sylabę słowa.",
+      "items": [
+        { "id": "fr-u1-01", "k": "w", "t": "bonjour", "r": "bążur", "pl": "dzień dobry", "hint": "bon = dobry, jour = dzień (jak ang. journal)" },
+        { "id": "fr-u1-02", "k": "w", "t": "bonsoir", "r": "bąsuar", "pl": "dobry wieczór", "hint": "bon + soir (wieczór)" },
+        { "id": "fr-u1-03", "k": "w", "t": "salut", "r": "salü", "pl": "cześć", "hint": "jak łac. salve; t na końcu nieme" },
+        { "id": "fr-u1-04", "k": "w", "t": "merci", "r": "mersi", "pl": "dziękuję", "hint": "jak ang. mercy — «łaska»" },
+        { "id": "fr-u1-05", "k": "w", "t": "oui", "r": "łi", "pl": "tak" },
+        { "id": "fr-u1-06", "k": "w", "t": "non", "r": "ną", "pl": "nie", "hint": "jak polskie «no», z nosowym ą" },
+        { "id": "fr-u1-07", "k": "w", "t": "pardon", "r": "pardą", "pl": "przepraszam", "hint": "jak ang. pardon" },
+        { "id": "fr-u1-08", "k": "w", "t": "enchanté", "r": "ąszante", "pl": "miło mi", "hint": "jak ang. enchanted — «oczarowany»" },
+        { "id": "fr-u1-09", "k": "p", "t": "s'il vous plaît", "r": "sil wu ple", "pl": "proszę" },
+        { "id": "fr-u1-10", "k": "p", "t": "au revoir", "r": "o rewuar", "pl": "do widzenia", "hint": "jak łac. revoir = zobaczyć znów" },
+        { "id": "fr-u1-11", "k": "p", "t": "comment allez-vous?", "r": "komą tale wu", "pl": "jak się pan ma?" },
+        { "id": "fr-u1-12", "k": "p", "t": "je ne comprends pas", "r": "że ne komprą pa", "pl": "nie rozumiem" },
+        { "id": "fr-u1-13", "k": "p", "t": "parlez-vous anglais?", "r": "parle wu ązle", "pl": "czy mówi pan po angielsku?" }
+      ]
+    },
+    {
+      "id": "fr-u2",
+      "title": "Kim jestem",
+      "icon": "🙋",
+      "tip": "Zaimek jest obowiązkowy: «je suis» = jestem, bo samo «suis» nie wystarcza. «Tu» mówisz do kolegi, «vous» do obcych i szefa. Przy zawodzie rodzajnika nie ma: je suis chef d'entreprise.",
+      "items": [
+        { "id": "fr-u2-01", "k": "w", "t": "je", "r": "że", "pl": "ja" },
+        { "id": "fr-u2-02", "k": "w", "t": "tu", "r": "tü", "pl": "ty (do kolegi)", "hint": "«ü» jak w niemieckim; usta jak do «u», mów «i»" },
+        { "id": "fr-u2-03", "k": "w", "t": "il", "r": "il", "pl": "on" },
+        { "id": "fr-u2-04", "k": "w", "t": "elle", "r": "el", "pl": "ona" },
+        { "id": "fr-u2-05", "k": "w", "t": "le nom", "r": "le ną", "pl": "nazwisko", "hint": "jak ang. name, łac. nomen" },
+        { "id": "fr-u2-06", "k": "w", "t": "un ami", "r": "ę nami", "pl": "przyjaciel", "hint": "łac. amicus; «un» łączy się z «ami»" },
+        { "id": "fr-u2-07", "k": "w", "t": "le travail", "r": "le trawaj", "pl": "praca", "hint": "jak ang. travel — dawniej mozolna praca" },
+        { "id": "fr-u2-08", "k": "w", "t": "l'entreprise", "r": "lątrepriz", "pl": "firma", "hint": "jak ang. enterprise, polskie «przedsiębiorstwo»" },
+        { "id": "fr-u2-09", "k": "p", "t": "je m'appelle", "r": "że mapel", "pl": "mam na imię", "hint": "dosłownie: nazywam się" },
+        { "id": "fr-u2-10", "k": "p", "t": "je suis polonais", "r": "że süi polone", "pl": "jestem Polakiem", "hint": "kobieta powie: polonaise" },
+        { "id": "fr-u2-11", "k": "p", "t": "je dirige une entreprise", "r": "że diriż ün ątrepriz", "pl": "prowadzę firmę", "hint": "diriger jak dyrygować, dyrektor" },
+        { "id": "fr-u2-12", "k": "p", "t": "je travaille dans la vente", "r": "że trawaj dą la wąt", "pl": "pracuję w sprzedaży" },
+        { "id": "fr-u2-13", "k": "p", "t": "et vous?", "r": "e wu", "pl": "a pan?" }
+      ]
+    },
+    {
+      "id": "fr-u3",
+      "title": "Liczby i pieniądze",
+      "icon": "💶",
+      "tip": "Przy «cinq» i «dix» ostatnia spółgłoska brzmi (sęk, dis), przy «trois» i «deux» jest nieme. Przecinek to ułamek, spacja oddziela tysiące: 1 000 €. «Cent» czytasz «są», jak w «percent».",
+      "items": [
+        { "id": "fr-u3-01", "k": "w", "t": "un", "r": "ę", "pl": "jeden", "hint": "nosowe «ę»" },
+        { "id": "fr-u3-02", "k": "w", "t": "deux", "r": "dö", "pl": "dwa", "hint": "«ö» jak w niemieckim; x nieme" },
+        { "id": "fr-u3-03", "k": "w", "t": "trois", "r": "truła", "pl": "trzy", "hint": "jak trójka, trio" },
+        { "id": "fr-u3-04", "k": "w", "t": "cinq", "r": "sęk", "pl": "pięć" },
+        { "id": "fr-u3-05", "k": "w", "t": "dix", "r": "dis", "pl": "dziesięć", "hint": "jak ang. decimal, dziesiętny" },
+        { "id": "fr-u3-06", "k": "w", "t": "cent", "r": "są", "pl": "sto", "hint": "jak centymetr, procent" },
+        { "id": "fr-u3-07", "k": "w", "t": "l'argent", "r": "larżą", "pl": "pieniądze", "hint": "łac. argentum — srebro, jak Argentyna" },
+        { "id": "fr-u3-08", "k": "w", "t": "le prix", "r": "le pri", "pl": "cena", "hint": "jak ang. prize/price" },
+        { "id": "fr-u3-09", "k": "p", "t": "c'est combien?", "r": "se kąbię", "pl": "ile to kosztuje?" },
+        { "id": "fr-u3-10", "k": "p", "t": "c'est trop cher", "r": "se tro szer", "pl": "to za drogo", "hint": "cher = drogi (też w liście: Cher Monsieur)" },
+        { "id": "fr-u3-11", "k": "p", "t": "c'est un bon prix", "r": "se tę bą pri", "pl": "to dobra cena" },
+        { "id": "fr-u3-12", "k": "p", "t": "on fait moitié-moitié", "r": "ą fe mułatje mułatje", "pl": "dzielimy pół na pół" },
+        { "id": "fr-u3-13", "k": "p", "t": "je paie par carte", "r": "że pe par kart", "pl": "zapłacę kartą", "hint": "payer jak ang. pay" }
+      ]
+    },
+    {
+      "id": "fr-u4",
+      "title": "Hotel i podróż",
+      "icon": "🏨",
+      "tip": "Rzeczownik zawsze z rodzajnikiem: le = rodzaj męski, la = żeński, l' przed samogłoską. Wiele słów to polskie zapożyczenia: hôtel, taxi, passeport, aéroport, billet (bilet).",
+      "items": [
+        { "id": "fr-u4-01", "k": "w", "t": "l'hôtel", "r": "lotel", "pl": "hotel", "hint": "h nieme; «ô» to zwykłe «o»" },
+        { "id": "fr-u4-02", "k": "w", "t": "la chambre", "r": "la sząbr", "pl": "pokój", "hint": "jak ang. chamber, polskie szambelan" },
+        { "id": "fr-u4-03", "k": "w", "t": "la clé", "r": "la kle", "pl": "klucz" },
+        { "id": "fr-u4-04", "k": "w", "t": "l'aéroport", "r": "laeropor", "pl": "lotnisko", "hint": "jak polskie aeroport, port lotniczy" },
+        { "id": "fr-u4-05", "k": "w", "t": "le taxi", "r": "le taksi", "pl": "taksówka", "hint": "jak polskie taxi" },
+        { "id": "fr-u4-06", "k": "w", "t": "le billet", "r": "le bije", "pl": "bilet", "hint": "jak polski bilet" },
+        { "id": "fr-u4-07", "k": "w", "t": "la rue", "r": "la rü", "pl": "ulica" },
+        { "id": "fr-u4-08", "k": "w", "t": "le passeport", "r": "le paspor", "pl": "paszport", "hint": "jak polski paszport" },
+        { "id": "fr-u4-09", "k": "p", "t": "j'ai une réservation", "r": "że ün rezerwasją", "pl": "mam rezerwację", "hint": "réservation jak rezerwacja" },
+        { "id": "fr-u4-10", "k": "p", "t": "où est l'hôtel?", "r": "u e lotel", "pl": "gdzie jest hotel?" },
+        { "id": "fr-u4-11", "k": "p", "t": "à l'aéroport, s'il vous plaît", "r": "a laeropor sil wu ple", "pl": "na lotnisko, proszę" },
+        { "id": "fr-u4-12", "k": "p", "t": "une nuit", "r": "ün nüi", "pl": "jedna noc", "hint": "łac. nox, noctis; jak ang. night" },
+        { "id": "fr-u4-13", "k": "p", "t": "quel est le mot de passe wifi?", "r": "kel e le mo de pas łifi", "pl": "jakie jest hasło do wifi?" }
+      ]
+    },
+    {
+      "id": "fr-u5",
+      "title": "Jedzenie i kawa",
+      "icon": "☕",
+      "tip": "«Sans» = bez: «sans sucre» to hasło do kawy. Z rodzajnikiem częściowym du/de la mówisz «trochę»: du pain = (trochę) chleba. Dźwięk «ou» to polskie «u», a «oi» to «ua».",
+      "items": [
+        { "id": "fr-u5-01", "k": "w", "t": "le café", "r": "le kafe", "pl": "kawa", "hint": "jak polska kawiarnia, z tureckiego" },
+        { "id": "fr-u5-02", "k": "w", "t": "l'eau", "r": "lo", "pl": "woda", "hint": "pisownia dziwna, czytaj samo «o»" },
+        { "id": "fr-u5-03", "k": "w", "t": "la viande", "r": "la wiąd", "pl": "mięso", "hint": "jak ang. viands" },
+        { "id": "fr-u5-04", "k": "w", "t": "le poulet", "r": "le pule", "pl": "kurczak", "hint": "jak ang. poultry, drób" },
+        { "id": "fr-u5-05", "k": "w", "t": "le riz", "r": "le ri", "pl": "ryż", "hint": "końcowe z nieme" },
+        { "id": "fr-u5-06", "k": "w", "t": "le pain", "r": "le pę", "pl": "chleb", "hint": "łac. panis, jak ang. pantry, panini" },
+        { "id": "fr-u5-07", "k": "w", "t": "la bière", "r": "la bier", "pl": "piwo", "hint": "jak niem. Bier" },
+        { "id": "fr-u5-08", "k": "w", "t": "l'addition", "r": "ladisją", "pl": "rachunek", "hint": "jak ang. addition — «suma»" },
+        { "id": "fr-u5-09", "k": "p", "t": "un café, s'il vous plaît", "r": "ę kafe sil wu ple", "pl": "poproszę kawę" },
+        { "id": "fr-u5-10", "k": "p", "t": "l'addition, s'il vous plaît", "r": "ladisją sil wu ple", "pl": "rachunek, proszę" },
+        { "id": "fr-u5-11", "k": "p", "t": "sans sucre", "r": "są sükr", "pl": "bez cukru", "hint": "sucre jak polski cukier" },
+        { "id": "fr-u5-12", "k": "p", "t": "j'ai faim", "r": "że fę", "pl": "jestem głodny", "hint": "dosłownie: mam głód" },
+        { "id": "fr-u5-13", "k": "p", "t": "c'est très bon", "r": "se tre bą", "pl": "to bardzo dobre" }
+      ]
+    },
+    {
+      "id": "fr-u6",
+      "title": "Interesy",
+      "icon": "🤝",
+      "tip": "Końcówki -tion, -ent, -aire to polskie słowa w francuskim stroju: réunion, contrat, partenaire, bénéfice, question, offre. Ucz się tylko wymowy, bo znaczenie już znasz.",
+      "items": [
+        { "id": "fr-u6-01", "k": "w", "t": "la réunion", "r": "la reünją", "pl": "spotkanie", "hint": "jak ang. reunion" },
+        { "id": "fr-u6-02", "k": "w", "t": "le contrat", "r": "le kątra", "pl": "umowa", "hint": "jak polski kontrakt" },
+        { "id": "fr-u6-03", "k": "w", "t": "le client", "r": "le klią", "pl": "klient", "hint": "jak polski klient; t nieme" },
+        { "id": "fr-u6-04", "k": "w", "t": "l'offre", "r": "lofr", "pl": "oferta", "hint": "jak polska oferta" },
+        { "id": "fr-u6-05", "k": "w", "t": "le bénéfice", "r": "le benefis", "pl": "zysk", "hint": "jak beneficjent, ang. benefit" },
+        { "id": "fr-u6-06", "k": "w", "t": "le partenaire", "r": "le partener", "pl": "partner", "hint": "jak polski partner" },
+        { "id": "fr-u6-07", "k": "w", "t": "le délai", "r": "le dele", "pl": "termin", "hint": "jak ang. delay — opóźnienie" },
+        { "id": "fr-u6-08", "k": "w", "t": "la question", "r": "la kestją", "pl": "pytanie", "hint": "jak ang. question, polska kwestia" },
+        { "id": "fr-u6-09", "k": "p", "t": "je suis d'accord", "r": "że süi dakor", "pl": "zgadzam się", "hint": "d'accord jak polski akord" },
+        { "id": "fr-u6-10", "k": "p", "t": "j'ai une offre", "r": "że ün ofr", "pl": "mam ofertę" },
+        { "id": "fr-u6-11", "k": "p", "t": "nous avons un accord", "r": "nu zawą ę nakor", "pl": "mamy umowę (dogadaliśmy się)" },
+        { "id": "fr-u6-12", "k": "p", "t": "on en parle demain", "r": "ą ą parl demę", "pl": "pogadajmy o tym jutro", "hint": "parler jak parlament, parlamentować" },
+        { "id": "fr-u6-13", "k": "p", "t": "appelez-moi plus tard", "r": "aple mua plü tar", "pl": "proszę zadzwonić później" }
+      ]
+    },
+    {
+      "id": "fr-u7",
+      "title": "Sport i trening",
+      "icon": "⚽",
+      "tip": "Czasowniki na -er (gagner, jouer) mają w «je/il» niemą końcówkę -e, a imiesłów to -é: nous avons gagné = wygraliśmy. Końcówki -er i -é czytasz tak samo, jako «e».",
+      "items": [
+        { "id": "fr-u7-01", "k": "w", "t": "le match", "r": "le matsz", "pl": "mecz", "hint": "jak polski mecz, ang. match" },
+        { "id": "fr-u7-02", "k": "w", "t": "l'équipe", "r": "lekip", "pl": "drużyna", "hint": "jak polska ekipa" },
+        { "id": "fr-u7-03", "k": "w", "t": "le but", "r": "le büt", "pl": "gol", "hint": "też «cel»; nie mylić z ang. but" },
+        { "id": "fr-u7-04", "k": "w", "t": "gagner", "r": "gańe", "pl": "wygrywać", "hint": "gn czytasz jak polskie «ń»" },
+        { "id": "fr-u7-05", "k": "w", "t": "perdre", "r": "perdr", "pl": "przegrywać", "hint": "jak ang. perdition; przegrać to «stracić»" },
+        { "id": "fr-u7-06", "k": "w", "t": "la salle", "r": "la sal", "pl": "sala (siłownia)", "hint": "pełna nazwa: la salle de sport" },
+        { "id": "fr-u7-07", "k": "w", "t": "l'entraînement", "r": "lątrenemą", "pl": "trening", "hint": "jak ang. train, trening" },
+        { "id": "fr-u7-08", "k": "w", "t": "fort", "r": "for", "pl": "silny", "hint": "jak fort, fortyfikacja; t nieme" },
+        { "id": "fr-u7-09", "k": "p", "t": "qui joue aujourd'hui?", "r": "ki żu ożurdüi", "pl": "kto dziś gra?" },
+        { "id": "fr-u7-10", "k": "p", "t": "nous avons gagné", "r": "nu zawą gańe", "pl": "wygraliśmy" },
+        { "id": "fr-u7-11", "k": "p", "t": "quel est le score?", "r": "kel e le skor", "pl": "jaki jest wynik?" },
+        { "id": "fr-u7-12", "k": "p", "t": "je m'entraîne tous les jours", "r": "że mątren tu le żur", "pl": "trenuję codziennie" },
+        { "id": "fr-u7-13", "k": "p", "t": "bonne chance", "r": "bon sząs", "pl": "powodzenia", "hint": "jak ang. chance, polska szansa" }
+      ]
+    },
+    {
+      "id": "fr-u8",
+      "title": "Czas i plany",
+      "icon": "📅",
+      "tip": "Dnia tygodnia używasz bez przyimka: lundi = w poniedziałek. «À» + godzina to «o»: à huit heures = o ósmej. Liczebnik czytasz zwykle bez końcowej spółgłoski, ale przed samogłoską ją łączysz.",
+      "items": [
+        { "id": "fr-u8-01", "k": "w", "t": "aujourd'hui", "r": "ożurdüi", "pl": "dzisiaj", "hint": "dosłownie: w dniu dzisiejszym" },
+        { "id": "fr-u8-02", "k": "w", "t": "demain", "r": "demę", "pl": "jutro", "hint": "łac. de mane — «od rana»" },
+        { "id": "fr-u8-03", "k": "w", "t": "maintenant", "r": "mętną", "pl": "teraz", "hint": "jak ang. maintain — «trzymać teraz»" },
+        { "id": "fr-u8-04", "k": "w", "t": "l'heure", "r": "lör", "pl": "godzina", "hint": "h nieme; jak ang. hour" },
+        { "id": "fr-u8-05", "k": "w", "t": "la semaine", "r": "la semen", "pl": "tydzień", "hint": "jak łac. septimana, polski semestr" },
+        { "id": "fr-u8-06", "k": "w", "t": "quand", "r": "ką", "pl": "kiedy", "hint": "d nieme" },
+        { "id": "fr-u8-07", "k": "w", "t": "lundi", "r": "lędi", "pl": "poniedziałek", "hint": "od łac. Luna, Księżyc" },
+        { "id": "fr-u8-08", "k": "w", "t": "vendredi", "r": "wąndredi", "pl": "piątek", "hint": "od łac. Venus; jak polska Wenus" },
+        { "id": "fr-u8-09", "k": "p", "t": "à demain", "r": "a demę", "pl": "do zobaczenia jutro" },
+        { "id": "fr-u8-10", "k": "p", "t": "à quelle heure?", "r": "a kel ör", "pl": "o której godzinie?" },
+        { "id": "fr-u8-11", "k": "p", "t": "je n'ai pas le temps", "r": "że ne pa le tą", "pl": "nie mam czasu", "hint": "temps jak ang. tempo, temporal" },
+        { "id": "fr-u8-12", "k": "p", "t": "on y va", "r": "ą ni wa", "pl": "idziemy", "hint": "dosłownie: idzie się tam" },
+        { "id": "fr-u8-13", "k": "p", "t": "à huit heures", "r": "a üit ör", "pl": "o ósmej" }
+      ]
+    }
+  ]
+}

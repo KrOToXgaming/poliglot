@@ -1,0 +1,208 @@
+{
+  "code": "zh",
+  "name": "Chiński",
+  "native": "中文",
+  "tts": "zh-CN",
+  "rtl": false,
+  "effort": 5,
+  "pitch": "Najwolniejszy start (znaki i 4 tony), ale gramatyka jest banalna: zero odmiany, zero rodzajów, a pinyin czyta się prawie po polsku (x=ś, q=ć, j=dź, zh=dż).",
+  "mascot": { "t": "乌鸦", "r": "wūyā" },
+  "cheer": [
+    { "t": "加油", "r": "jiāyóu", "pl": "Dawaj!" },
+    { "t": "太棒了", "r": "tài bàng le", "pl": "Świetnie!" },
+    { "t": "很好", "r": "hěn hǎo", "pl": "Bardzo dobrze!" },
+    { "t": "没错", "r": "méicuò", "pl": "Dokładnie tak!" }
+  ],
+  "units": [
+    {
+      "id": "zh-u1",
+      "title": "Tony i pinyin",
+      "icon": "🎵",
+      "tip": "Chiński ma 4 tony + lekki. Ta sama sylaba ma inne znaczenie zależnie od melodii: mā = mama, mǎ = koń. Pinyin czyta się niemal po polsku, ale uwaga: x = ś, q = ć, j = dź, zh = dż, c = c, r = miękkie ż.",
+      "items": [
+        { "id": "zh-u1-01", "k": "l", "t": "mā", "r": "mā", "pl": "ton 1 — wysoki, równy", "say": "妈", "hint": "Jak śpiewanie jednej wysokiej nuty: «maaa» (妈 = mama)" },
+        { "id": "zh-u1-02", "k": "l", "t": "má", "r": "má", "pl": "ton 2 — rosnący", "say": "麻", "hint": "Jak zdziwione «co?»: głos idzie w górę" },
+        { "id": "zh-u1-03", "k": "l", "t": "mǎ", "r": "mǎ", "pl": "ton 3 — opadająco-rosnący", "say": "马", "hint": "Zniżasz głos i lekko podnosisz, jak «no nie…»" },
+        { "id": "zh-u1-04", "k": "l", "t": "mà", "r": "mà", "pl": "ton 4 — krótki, opadający", "say": "骂", "hint": "Ostry rozkaz: «Stój!» — głos spada z góry" },
+        { "id": "zh-u1-05", "k": "l", "t": "ma", "r": "ma", "pl": "ton 0 — lekki, bez akcentu", "say": "吗", "hint": "Krótko i słabo, jak końcówka pytania (吗 = czy?)" },
+        { "id": "zh-u1-06", "k": "l", "t": "x", "r": "xī", "pl": "ś", "say": "西", "hint": "xī = «śi»" },
+        { "id": "zh-u1-07", "k": "l", "t": "q", "r": "qī", "pl": "ć (z przydechem)", "say": "七", "hint": "qī (siedem) = «ći» z dmuchnięciem" },
+        { "id": "zh-u1-08", "k": "l", "t": "j", "r": "jī", "pl": "dź", "say": "鸡", "hint": "jī (kurczak) = «dźi», bez przydechu" },
+        { "id": "zh-u1-09", "k": "l", "t": "sh", "r": "shì", "pl": "sz", "say": "是", "hint": "shì = «szy», język cofnięty" },
+        { "id": "zh-u1-10", "k": "l", "t": "ch", "r": "chī", "pl": "cz (z przydechem)", "say": "吃", "hint": "chī (jeść) = «czy» z dmuchnięciem" },
+        { "id": "zh-u1-11", "k": "l", "t": "zh", "r": "zhī", "pl": "dż", "say": "知", "hint": "zhī = «dży», jak w «dżem», język cofnięty" },
+        { "id": "zh-u1-12", "k": "l", "t": "z", "r": "zì", "pl": "dz", "say": "字", "hint": "zì (znak pisma) = «dzy»" },
+        { "id": "zh-u1-13", "k": "l", "t": "c", "r": "cì", "pl": "c (z przydechem)", "say": "次", "hint": "cì = «cy» z dmuchnięciem" },
+        { "id": "zh-u1-14", "k": "l", "t": "r", "r": "rì", "pl": "miękkie ż", "say": "日", "hint": "rì (słońce, dzień) = «żi», jak w «żyć» z języka cofniętego" }
+      ]
+    },
+    {
+      "id": "zh-u2",
+      "title": "Pierwszy kontakt",
+      "icon": "👋",
+      "tip": "Chiński nie ma odmiany ani rodzajów, więc «nie» to po prostu 不 przed czasownikiem. Pytanie robisz, dodając 吗 na końcu zdania, bez zmiany szyku. Pinyin 不 i 一 pokazujemy w tonie słownikowym (bù, yī), choć w mowie się zmieniają.",
+      "items": [
+        { "id": "zh-u2-01", "k": "w", "t": "你好", "r": "nǐ hǎo", "pl": "cześć", "hint": "Dwa tony 3 obok siebie: pierwszy czytasz jak ton 2 («ní hǎo»)" },
+        { "id": "zh-u2-02", "k": "w", "t": "早上好", "r": "zǎoshang hǎo", "pl": "dzień dobry (rano)", "hint": "早 = słońce nad linią horyzontu, czyli wcześnie" },
+        { "id": "zh-u2-03", "k": "w", "t": "谢谢", "r": "xièxie", "pl": "dziękuję", "hint": "x = ś: «śje-śje», druga sylaba lekka" },
+        { "id": "zh-u2-04", "k": "w", "t": "对不起", "r": "duìbuqǐ", "pl": "przepraszam", "hint": "q = ć: «dłej-bu-ći»" },
+        { "id": "zh-u2-05", "k": "w", "t": "再见", "r": "zàijiàn", "pl": "do widzenia", "hint": "见 = oko na nogach, czyli widzieć; dosłownie «znów zobaczyć»" },
+        { "id": "zh-u2-06", "k": "w", "t": "对", "r": "duì", "pl": "tak (zgadza się)", "hint": "Chińczycy nie mówią «tak», tylko «zgadza się»" },
+        { "id": "zh-u2-07", "k": "w", "t": "不", "r": "bù", "pl": "nie", "hint": "Ton 4, krótko i stanowczo, jak «nie!»" },
+        { "id": "zh-u2-08", "k": "w", "t": "请", "r": "qǐng", "pl": "proszę (prośba)", "hint": "q = ć: «ćing»" },
+        { "id": "zh-u2-09", "k": "p", "t": "你好吗", "r": "nǐ hǎo ma", "pl": "jak się masz?", "seg": ["你", "好", "吗"] },
+        { "id": "zh-u2-10", "k": "p", "t": "我很好，谢谢", "r": "wǒ hěn hǎo, xièxie", "pl": "dobrze, dziękuję", "seg": ["我", "很", "好，", "谢谢"] },
+        { "id": "zh-u2-11", "k": "p", "t": "我不懂", "r": "wǒ bù dǒng", "pl": "nie rozumiem", "seg": ["我", "不", "懂"] },
+        { "id": "zh-u2-12", "k": "p", "t": "你说英语吗", "r": "nǐ shuō Yīngyǔ ma", "pl": "mówisz po angielsku?", "seg": ["你", "说", "英语", "吗"] },
+        { "id": "zh-u2-13", "k": "p", "t": "很高兴认识你", "r": "hěn gāoxìng rènshi nǐ", "pl": "miło mi cię poznać", "seg": ["很", "高兴", "认识", "你"] }
+      ]
+    },
+    {
+      "id": "zh-u3",
+      "title": "Kim jestem",
+      "icon": "🙋",
+      "tip": "Bez odmiany: 我 to «ja», «mnie», «mój» zależnie od miejsca. Liczbę mnogą robi 们 (我们 = my). «Jestem» to 是 i nigdy się nie zmienia. Narodowość to kraj + 人 (człowiek): 波兰人 = Polak.",
+      "items": [
+        { "id": "zh-u3-01", "k": "w", "t": "我", "r": "wǒ", "pl": "ja", "hint": "Brzmi jak «łoł» z opadającym tonem" },
+        { "id": "zh-u3-02", "k": "w", "t": "你", "r": "nǐ", "pl": "ty", "hint": "亻 = człowiek obok: ten drugi, czyli ty" },
+        { "id": "zh-u3-03", "k": "w", "t": "他", "r": "tā", "pl": "on", "hint": "Ona to 她 (z 女 = kobieta), brzmi tak samo: tā" },
+        { "id": "zh-u3-04", "k": "w", "t": "是", "r": "shì", "pl": "być (jestem, jest)", "hint": "sh = sz: «szy», ton 4 spada krótko" },
+        { "id": "zh-u3-05", "k": "w", "t": "名字", "r": "míngzi", "pl": "imię", "hint": "字 = dach nad dzieckiem 子: znak/nazwa" },
+        { "id": "zh-u3-06", "k": "w", "t": "波兰", "r": "Bōlán", "pl": "Polska", "hint": "Bōlán brzmi jak «Polan»: łatwo zapamiętać" },
+        { "id": "zh-u3-07", "k": "w", "t": "朋友", "r": "péngyou", "pl": "przyjaciel / kolega", "hint": "朋 = dwa księżyce obok siebie, parka przyjaciół" },
+        { "id": "zh-u3-08", "k": "w", "t": "公司", "r": "gōngsī", "pl": "firma", "hint": "公 = sprawa publiczna, 司 = urząd: razem firma" },
+        { "id": "zh-u3-09", "k": "p", "t": "我叫亚当", "r": "wǒ jiào Yàdāng", "pl": "mam na imię Adam", "seg": ["我", "叫", "亚当"] },
+        { "id": "zh-u3-10", "k": "p", "t": "我是波兰人", "r": "wǒ shì Bōlánrén", "pl": "jestem Polakiem", "seg": ["我", "是", "波兰人"] },
+        { "id": "zh-u3-11", "k": "p", "t": "我开公司", "r": "wǒ kāi gōngsī", "pl": "prowadzę firmę", "seg": ["我", "开", "公司"] },
+        { "id": "zh-u3-12", "k": "p", "t": "我做销售", "r": "wǒ zuò xiāoshòu", "pl": "pracuję w sprzedaży", "seg": ["我", "做", "销售"] },
+        { "id": "zh-u3-13", "k": "p", "t": "你呢", "r": "nǐ ne", "pl": "a ty?", "seg": ["你", "呢"] }
+      ]
+    },
+    {
+      "id": "zh-u4",
+      "title": "Liczby i pieniądze",
+      "icon": "💰",
+      "tip": "Liczby są logiczne: 10 = 十, 11 = 十一, 20 = 二十, 100 = 一百. Między liczbą a rzeczownikiem wchodzi słowo miarowe (一个 = jeden egzemplarz), a «za» + przymiotnik to 太…了: 太贵了 = za drogo.",
+      "items": [
+        { "id": "zh-u4-01", "k": "w", "t": "一", "r": "yī", "pl": "jeden", "hint": "Jedna kreska poziomo: dosłownie «1»" },
+        { "id": "zh-u4-02", "k": "w", "t": "二", "r": "èr", "pl": "dwa", "hint": "Dwie kreski poziomo" },
+        { "id": "zh-u4-03", "k": "w", "t": "三", "r": "sān", "pl": "trzy", "hint": "Trzy kreski poziomo" },
+        { "id": "zh-u4-04", "k": "w", "t": "五", "r": "wǔ", "pl": "pięć", "hint": "wǔ brzmi jak «u» z lekkim «ł» na początku" },
+        { "id": "zh-u4-05", "k": "w", "t": "十", "r": "shí", "pl": "dziesięć", "hint": "Krzyżyk +, jak rzymskie X; sh = sz: «szy»" },
+        { "id": "zh-u4-06", "k": "w", "t": "一百", "r": "yībǎi", "pl": "sto", "hint": "Dosłownie «jedna setka»" },
+        { "id": "zh-u4-07", "k": "w", "t": "钱", "r": "qián", "pl": "pieniądze", "hint": "钅 = metal: kiedyś monety; q = ć: «ćjen»" },
+        { "id": "zh-u4-08", "k": "w", "t": "价格", "r": "jiàgé", "pl": "cena", "hint": "j = dź: «dźja-gie»" },
+        { "id": "zh-u4-09", "k": "p", "t": "多少钱", "r": "duōshao qián", "pl": "ile to kosztuje?", "seg": ["多少", "钱"] },
+        { "id": "zh-u4-10", "k": "p", "t": "太贵了", "r": "tài guì le", "pl": "za drogo", "seg": ["太", "贵", "了"] },
+        { "id": "zh-u4-11", "k": "p", "t": "价格不错", "r": "jiàgé bùcuò", "pl": "dobra cena", "seg": ["价格", "不错"] },
+        { "id": "zh-u4-12", "k": "p", "t": "五五开", "r": "wǔ wǔ kāi", "pl": "pół na pół (50/50)", "seg": ["五", "五", "开"] },
+        { "id": "zh-u4-13", "k": "p", "t": "我刷卡", "r": "wǒ shuākǎ", "pl": "zapłacę kartą", "seg": ["我", "刷卡"] }
+      ]
+    },
+    {
+      "id": "zh-u5",
+      "title": "Hotel i podróż",
+      "icon": "🏨",
+      "tip": "Miejsce pytasz tak: rzecz + 在哪里 (jest gdzie?). 在 to «znajduje się». Prośbę uprzejmą zaczynasz od 请 (qǐng), a «na» + miejsce to 去 (jechać do): 请去机场 = proszę na lotnisko.",
+      "items": [
+        { "id": "zh-u5-01", "k": "w", "t": "酒店", "r": "jiǔdiàn", "pl": "hotel", "hint": "酒 = butelka z kroplami; 店 = sklep: dosłownie «sklep z winem»" },
+        { "id": "zh-u5-02", "k": "w", "t": "房间", "r": "fángjiān", "pl": "pokój", "hint": "间 = brama ze słońcem w środku: szczelina światła" },
+        { "id": "zh-u5-03", "k": "w", "t": "钥匙", "r": "yàoshi", "pl": "klucz", "hint": "钅 = metal; wymowa «jao-szy», ostatnia sylaba lekka" },
+        { "id": "zh-u5-04", "k": "w", "t": "机场", "r": "jīchǎng", "pl": "lotnisko", "hint": "机 = maszyna; ch = cz: «dźi-czang»" },
+        { "id": "zh-u5-05", "k": "w", "t": "出租车", "r": "chūzūchē", "pl": "taksówka", "hint": "车 = samochód z góry: koło, oś i korpus" },
+        { "id": "zh-u5-06", "k": "w", "t": "票", "r": "piào", "pl": "bilet", "hint": "Brzmi jak «pjao»; ton 4" },
+        { "id": "zh-u5-07", "k": "w", "t": "路", "r": "lù", "pl": "ulica / droga", "hint": "足 = stopa po lewej: coś, po czym idziesz" },
+        { "id": "zh-u5-08", "k": "w", "t": "护照", "r": "hùzhào", "pl": "paszport", "hint": "zh = dż: «chu-dżao»; ton 4 spada" },
+        { "id": "zh-u5-09", "k": "p", "t": "我有预订", "r": "wǒ yǒu yùdìng", "pl": "mam rezerwację", "seg": ["我", "有", "预订"] },
+        { "id": "zh-u5-10", "k": "p", "t": "酒店在哪里", "r": "jiǔdiàn zài nǎlǐ", "pl": "gdzie jest hotel?", "seg": ["酒店", "在", "哪里"] },
+        { "id": "zh-u5-11", "k": "p", "t": "请去机场", "r": "qǐng qù jīchǎng", "pl": "na lotnisko, proszę", "seg": ["请", "去", "机场"] },
+        { "id": "zh-u5-12", "k": "p", "t": "我住一晚", "r": "wǒ zhù yī wǎn", "pl": "zostaję na jedną noc", "seg": ["我", "住", "一晚"] },
+        { "id": "zh-u5-13", "k": "p", "t": "无线网密码是什么", "r": "wúxiànwǎng mìmǎ shì shénme", "pl": "jakie jest hasło do wifi?", "seg": ["无线网", "密码", "是", "什么"] }
+      ]
+    },
+    {
+      "id": "zh-u6",
+      "title": "Jedzenie i kawa",
+      "icon": "☕",
+      "tip": "Zamawiasz wzorem 我要 + liczba + słowo miarowe + rzecz: 我要一杯咖啡. Dla napojów w kubku/szklance miarą jest 杯 (bēi). Słowa 咖啡 i 啤酒 łatwo zgadnąć: kāfēi brzmi jak «kawa», a 肉 (ròu) to mięso.",
+      "items": [
+        { "id": "zh-u6-01", "k": "w", "t": "咖啡", "r": "kāfēi", "pl": "kawa", "hint": "Jak «kafe» z kawiarni; oba znaki mają 口 (usta)" },
+        { "id": "zh-u6-02", "k": "w", "t": "水", "r": "shuǐ", "pl": "woda", "hint": "Środkowa kreska i pryski po bokach: strumień" },
+        { "id": "zh-u6-03", "k": "w", "t": "肉", "r": "ròu", "pl": "mięso", "hint": "Wygląda jak kawałek mięsa z żyłkami; r = miękkie ż" },
+        { "id": "zh-u6-04", "k": "w", "t": "鸡肉", "r": "jīròu", "pl": "kurczak", "hint": "鸡 (jī, kura) + 肉 (mięso): dosłownie «mięso kury»" },
+        { "id": "zh-u6-05", "k": "w", "t": "米饭", "r": "mǐfàn", "pl": "ryż", "hint": "米 = ziarna ryżu na kłosie; 饭 = jedzenie" },
+        { "id": "zh-u6-06", "k": "w", "t": "面包", "r": "miànbāo", "pl": "chleb", "hint": "Brzmi «mjen-bao»; 包 = coś zawiniętego (bułka)" },
+        { "id": "zh-u6-07", "k": "w", "t": "啤酒", "r": "píjiǔ", "pl": "piwo", "hint": "píjiǔ: «pi-» jak w «piwo», 酒 = alkohol" },
+        { "id": "zh-u6-08", "k": "w", "t": "账单", "r": "zhàngdān", "pl": "rachunek", "hint": "zh = dż: «dżang-dan»; 贝 w 账 to dawna muszla-pieniądz" },
+        { "id": "zh-u6-09", "k": "p", "t": "我要一杯咖啡", "r": "wǒ yào yī bēi kāfēi", "pl": "poproszę kawę", "seg": ["我", "要", "一杯", "咖啡"] },
+        { "id": "zh-u6-10", "k": "p", "t": "请买单", "r": "qǐng mǎidān", "pl": "poproszę rachunek", "seg": ["请", "买单"] },
+        { "id": "zh-u6-11", "k": "p", "t": "不要糖", "r": "bùyào táng", "pl": "bez cukru", "seg": ["不要", "糖"] },
+        { "id": "zh-u6-12", "k": "p", "t": "我饿了", "r": "wǒ è le", "pl": "jestem głodny", "seg": ["我", "饿", "了"] },
+        { "id": "zh-u6-13", "k": "p", "t": "很好吃", "r": "hěn hǎochī", "pl": "bardzo smaczne", "seg": ["很", "好吃"] }
+      ]
+    },
+    {
+      "id": "zh-u7",
+      "title": "Interesy",
+      "icon": "🤝",
+      "tip": "Czasowniki się nie odmieniają: 我同意 znaczy «zgadzam się» i «zgodziłem się» zależnie od kontekstu. Podwojenie czasownika (谈谈) łagodzi prośbę: «pogadajmy trochę». 给我 + czasownik to «zrób dla mnie».",
+      "items": [
+        { "id": "zh-u7-01", "k": "w", "t": "会议", "r": "huìyì", "pl": "spotkanie / narada", "hint": "h = ch: «chuej-i»; 议 = słowa i dyskusja" },
+        { "id": "zh-u7-02", "k": "w", "t": "合同", "r": "hétong", "pl": "umowa", "hint": "合 = zebrać razem, 同 = ten sam: obie strony tak samo" },
+        { "id": "zh-u7-03", "k": "w", "t": "客户", "r": "kèhù", "pl": "klient", "hint": "客 = gość pod dachem; 户 = drzwi" },
+        { "id": "zh-u7-04", "k": "w", "t": "报价", "r": "bàojià", "pl": "oferta (wycena)", "hint": "报 = zgłosić, 价 = cena: «zgłosić cenę»" },
+        { "id": "zh-u7-05", "k": "w", "t": "利润", "r": "lìrùn", "pl": "zysk", "hint": "利 = sierp przy zbożu: żniwa; r = miękkie ż" },
+        { "id": "zh-u7-06", "k": "w", "t": "伙伴", "r": "huǒbàn", "pl": "partner", "hint": "亻 = człowiek: ludzie przy jednym ognisku (火)" },
+        { "id": "zh-u7-07", "k": "w", "t": "时间", "r": "shíjiān", "pl": "czas", "hint": "时 = słońce 日 + świątynia: godziny; 间 = przerwa" },
+        { "id": "zh-u7-08", "k": "w", "t": "问题", "r": "wèntí", "pl": "pytanie / problem", "hint": "问 = usta 口 w bramie 门: ktoś pyta w drzwiach" },
+        { "id": "zh-u7-09", "k": "p", "t": "我们谈谈", "r": "wǒmen tántan", "pl": "porozmawiajmy", "seg": ["我们", "谈谈"] },
+        { "id": "zh-u7-10", "k": "p", "t": "我同意", "r": "wǒ tóngyì", "pl": "zgadzam się", "seg": ["我", "同意"] },
+        { "id": "zh-u7-11", "k": "p", "t": "我有一个报价", "r": "wǒ yǒu yī gè bàojià", "pl": "mam ofertę", "seg": ["我", "有", "一个", "报价"] },
+        { "id": "zh-u7-12", "k": "p", "t": "我们成交", "r": "wǒmen chéngjiāo", "pl": "mamy deal", "seg": ["我们", "成交"] },
+        { "id": "zh-u7-13", "k": "p", "t": "给我打电话", "r": "gěi wǒ dǎ diànhuà", "pl": "zadzwoń do mnie", "seg": ["给我", "打", "电话"] }
+      ]
+    },
+    {
+      "id": "zh-u8",
+      "title": "Sport i trening",
+      "icon": "⚽",
+      "tip": "Zakończenie czynności oznacza 了 po czasowniku: 赢了 = wygrał(em/iśmy). W pytaniu o wynik «ile» to 多少 (duōshao). Znak 球 (qiú) to piłka: jest w 球队 (drużyna) i 进球 (gol). «Kto» to 谁 (shéi).",
+      "items": [
+        { "id": "zh-u8-01", "k": "w", "t": "比赛", "r": "bǐsài", "pl": "mecz", "hint": "比 = dwie osoby obok siebie, porównują się" },
+        { "id": "zh-u8-02", "k": "w", "t": "球队", "r": "qiúduì", "pl": "drużyna", "hint": "q = ć: «ćiu-dłej»; 球 = piłka" },
+        { "id": "zh-u8-03", "k": "w", "t": "进球", "r": "jìnqiú", "pl": "gol", "hint": "进 = wejść, 球 = piłka: piłka weszła" },
+        { "id": "zh-u8-04", "k": "w", "t": "赢", "r": "yíng", "pl": "wygrać", "hint": "Złożony znak z pieniądzem 贝 w środku: zysk" },
+        { "id": "zh-u8-05", "k": "w", "t": "输", "r": "shū", "pl": "przegrać", "hint": "sh = sz: «szu», ton 1 wysoko, jak westchnienie po porażce" },
+        { "id": "zh-u8-06", "k": "w", "t": "健身房", "r": "jiànshēnfáng", "pl": "siłownia", "hint": "健 = zdrowy, 身 = ciało, 房 = pokój: «pokój zdrowego ciała»" },
+        { "id": "zh-u8-07", "k": "w", "t": "训练", "r": "xùnliàn", "pl": "trening", "hint": "x = ś: «śjun-ljen»" },
+        { "id": "zh-u8-08", "k": "w", "t": "强壮", "r": "qiángzhuàng", "pl": "silny", "hint": "q = ć, zh = dż: «ćjang-dżłang»" },
+        { "id": "zh-u8-09", "k": "p", "t": "谁在比赛", "r": "shéi zài bǐsài", "pl": "kto gra?", "seg": ["谁", "在", "比赛"] },
+        { "id": "zh-u8-10", "k": "p", "t": "我们赢了", "r": "wǒmen yíng le", "pl": "wygraliśmy", "seg": ["我们", "赢", "了"] },
+        { "id": "zh-u8-11", "k": "p", "t": "比分是多少", "r": "bǐfēn shì duōshao", "pl": "jaki jest wynik?", "seg": ["比分", "是", "多少"] },
+        { "id": "zh-u8-12", "k": "p", "t": "我每天训练", "r": "wǒ měitiān xùnliàn", "pl": "trenuję codziennie", "seg": ["我", "每天", "训练"] },
+        { "id": "zh-u8-13", "k": "p", "t": "祝你好运", "r": "zhù nǐ hǎoyùn", "pl": "powodzenia", "seg": ["祝", "你", "好运"] }
+      ]
+    },
+    {
+      "id": "zh-u9",
+      "title": "Czas i plany",
+      "icon": "🗓️",
+      "tip": "Czas stoi PRZED czynnością: 明天见 (jutro + widzieć). Godzinę podajesz liczba + 点 (八点 = ósma). Dni tygodnia to 星期 + liczba: poniedziałek = 星期一, piątek = 星期五, niedziela = 星期天.",
+      "items": [
+        { "id": "zh-u9-01", "k": "w", "t": "今天", "r": "jīntiān", "pl": "dziś", "hint": "天 = niebo nad człowiekiem 大: dzień" },
+        { "id": "zh-u9-02", "k": "w", "t": "明天", "r": "míngtiān", "pl": "jutro", "hint": "明 = słońce 日 + księżyc 月: kolejny jasny dzień" },
+        { "id": "zh-u9-03", "k": "w", "t": "现在", "r": "xiànzài", "pl": "teraz", "hint": "x = ś: «śjen-dzaj»" },
+        { "id": "zh-u9-04", "k": "w", "t": "小时", "r": "xiǎoshí", "pl": "godzina (czas trwania)", "hint": "小 = mały + 时 = czas: mała jednostka czasu" },
+        { "id": "zh-u9-05", "k": "w", "t": "星期", "r": "xīngqī", "pl": "tydzień", "hint": "星 = gwiazda: w gwiazdy patrzyło się na tygodnie" },
+        { "id": "zh-u9-06", "k": "w", "t": "什么时候", "r": "shénme shíhou", "pl": "kiedy?", "hint": "什么 = co, 时候 = moment: «w jakim momencie?»" },
+        { "id": "zh-u9-07", "k": "w", "t": "星期一", "r": "xīngqīyī", "pl": "poniedziałek", "hint": "Tydzień + 1: dosłownie «pierwszy dzień»" },
+        { "id": "zh-u9-08", "k": "w", "t": "星期五", "r": "xīngqīwǔ", "pl": "piątek", "hint": "Tydzień + 5: piątek to «dzień piąty»" },
+        { "id": "zh-u9-09", "k": "p", "t": "明天见", "r": "míngtiān jiàn", "pl": "do jutra", "seg": ["明天", "见"] },
+        { "id": "zh-u9-10", "k": "p", "t": "现在几点", "r": "xiànzài jǐ diǎn", "pl": "która jest godzina?", "seg": ["现在", "几", "点"] },
+        { "id": "zh-u9-11", "k": "p", "t": "我没有时间", "r": "wǒ méiyǒu shíjiān", "pl": "nie mam czasu", "seg": ["我", "没有", "时间"] },
+        { "id": "zh-u9-12", "k": "p", "t": "我们走吧", "r": "wǒmen zǒu ba", "pl": "chodźmy", "seg": ["我们", "走", "吧"] },
+        { "id": "zh-u9-13", "k": "p", "t": "八点见", "r": "bā diǎn jiàn", "pl": "widzimy się o ósmej", "seg": ["八点", "见"] }
+      ]
+    }
+  ]
+}

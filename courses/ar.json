@@ -1,0 +1,1089 @@
+{
+  "code": "ar",
+  "name": "Arabski",
+  "native": "العربية",
+  "tts": "ar-SA",
+  "rtl": true,
+  "effort": 5,
+  "pitch": "Alfabet i gardłowe dźwięki to bariera, ale tylko 28 liter, regularna gramatyka i sporo słów, które już znasz (kawa, cukier, alkohol, algebra), robią z arabskiego wykonalną przygodę.",
+  "mascot": {
+    "t": "غُرَاب",
+    "r": "ghurāb"
+  },
+  "cheer": [
+    {
+      "t": "يَلَّا",
+      "pl": "Dawaj!"
+    },
+    {
+      "t": "مُمْتَاز",
+      "pl": "Świetnie!"
+    },
+    {
+      "t": "أَحْسَنْتَ",
+      "pl": "Brawo!"
+    }
+  ],
+  "units": [
+    {
+      "id": "ar-u1",
+      "title": "Litery 1: alif – chā’",
+      "icon": "🔤",
+      "tip": "Arabski czyta się od prawej do lewej. Litery łączą się w słowie i zmieniają kształt, ale „szkielet” zostaje ten sam. Wiele liter różni się tylko kropkami: ب ت ث to ta sama miska, a ج ح خ ten sam haczyk.",
+      "items": [
+        {
+          "id": "ar-u1-01",
+          "k": "l",
+          "t": "ا",
+          "r": "alif",
+          "pl": "ā (długie a)",
+          "hint": "prosta pionowa kreska, jak cyfra 1"
+        },
+        {
+          "id": "ar-u1-02",
+          "k": "l",
+          "t": "ب",
+          "r": "bā’",
+          "pl": "b",
+          "hint": "miska z jedną kropką pod spodem"
+        },
+        {
+          "id": "ar-u1-03",
+          "k": "l",
+          "t": "ت",
+          "r": "tā’",
+          "pl": "t",
+          "hint": "ta sama miska, dwie kropki nad nią"
+        },
+        {
+          "id": "ar-u1-04",
+          "k": "l",
+          "t": "ث",
+          "r": "thā’",
+          "pl": "th (jak ang. think)",
+          "hint": "ta sama miska, trzy kropki nad nią"
+        },
+        {
+          "id": "ar-u1-05",
+          "k": "l",
+          "t": "ج",
+          "r": "dżīm",
+          "pl": "dż",
+          "hint": "haczyk z kropką w środku, jak „dż” w dżungli"
+        },
+        {
+          "id": "ar-u1-06",
+          "k": "l",
+          "t": "ح",
+          "r": "ḥā’",
+          "pl": "ḥ (mocne, chuchane h)",
+          "hint": "jak ج, ale bez kropki"
+        },
+        {
+          "id": "ar-u1-07",
+          "k": "l",
+          "t": "خ",
+          "r": "chā’",
+          "pl": "ch",
+          "hint": "jak ج, ale kropka nad głową"
+        }
+      ]
+    },
+    {
+      "id": "ar-u2",
+      "title": "Litery 2: dāl – ṣād",
+      "icon": "🔤",
+      "tip": "Litery d, dh, r, z nie łączą się z następną literą: po nich słowo „urywa się” i następna litera zaczyna się od nowa. Ṣād (ص) to „ciężkie s”: wymawiasz je z cofniętym językiem.",
+      "items": [
+        {
+          "id": "ar-u2-01",
+          "k": "l",
+          "t": "د",
+          "r": "dāl",
+          "pl": "d",
+          "hint": "mały łuk, jak połowa litery D"
+        },
+        {
+          "id": "ar-u2-02",
+          "k": "l",
+          "t": "ذ",
+          "r": "dhāl",
+          "pl": "dh (jak ang. this)",
+          "hint": "dāl z kropką nad sobą"
+        },
+        {
+          "id": "ar-u2-03",
+          "k": "l",
+          "t": "ر",
+          "r": "rā’",
+          "pl": "r",
+          "hint": "jak przecinek zsuwający się pod linię"
+        },
+        {
+          "id": "ar-u2-04",
+          "k": "l",
+          "t": "ز",
+          "r": "zāj",
+          "pl": "z",
+          "hint": "rā’ z kropką: z jak „zebra”"
+        },
+        {
+          "id": "ar-u2-05",
+          "k": "l",
+          "t": "س",
+          "r": "sīn",
+          "pl": "s",
+          "hint": "trzy małe zęby, jak grzebyk"
+        },
+        {
+          "id": "ar-u2-06",
+          "k": "l",
+          "t": "ش",
+          "r": "szīn",
+          "pl": "sz",
+          "hint": "sīn z trzema kropkami nad zębami"
+        },
+        {
+          "id": "ar-u2-07",
+          "k": "l",
+          "t": "ص",
+          "r": "ṣād",
+          "pl": "ṣ (ciężkie, emfatyczne s)",
+          "hint": "pętla z ogonkiem, jak oko z rzęsą"
+        }
+      ]
+    },
+    {
+      "id": "ar-u3",
+      "title": "Litery 3: ḍād – qāf",
+      "icon": "🔤",
+      "tip": "Trzy ciężkie litery (ض ط ظ) to „emfatyczne” d, t, z: mówisz je z cofniętym językiem, a sąsiednie samogłoski brzmią niżej. ع i غ to dźwięki z gardła; ق to k z samego tyłu gardła.",
+      "items": [
+        {
+          "id": "ar-u3-01",
+          "k": "l",
+          "t": "ض",
+          "r": "ḍād",
+          "pl": "ḍ (ciężkie, emfatyczne d)",
+          "hint": "ṣād z kropką nad pętlą"
+        },
+        {
+          "id": "ar-u3-02",
+          "k": "l",
+          "t": "ط",
+          "r": "ṭā’",
+          "pl": "ṭ (ciężkie, emfatyczne t)",
+          "hint": "pętla z pionową kreską, jak piłka na patyku"
+        },
+        {
+          "id": "ar-u3-03",
+          "k": "l",
+          "t": "ظ",
+          "r": "ẓā’",
+          "pl": "ẓ (ciężkie, emfatyczne z)",
+          "hint": "ṭā’ z kropką nad sobą"
+        },
+        {
+          "id": "ar-u3-04",
+          "k": "l",
+          "t": "ع",
+          "r": "‘ajn",
+          "pl": "‘ajn (ściśnięte gardłowe a)",
+          "hint": "kształt jak oko z ogonkiem; to „krztuszone” a"
+        },
+        {
+          "id": "ar-u3-05",
+          "k": "l",
+          "t": "غ",
+          "r": "ghajn",
+          "pl": "gh (jak francuskie r)",
+          "hint": "‘ajn z kropką nad głową"
+        },
+        {
+          "id": "ar-u3-06",
+          "k": "l",
+          "t": "ف",
+          "r": "fā’",
+          "pl": "f",
+          "hint": "pętla z jedną kropką nad nią"
+        },
+        {
+          "id": "ar-u3-07",
+          "k": "l",
+          "t": "ق",
+          "r": "qāf",
+          "pl": "q (k z głębi gardła)",
+          "hint": "pętla z dwiema kropkami i długim ogonem"
+        }
+      ]
+    },
+    {
+      "id": "ar-u4",
+      "title": "Litery 4: kāf – jā’ i samogłoski",
+      "icon": "🔤",
+      "tip": "Arabskie samogłoski krótkie to znaczki nad i pod literą: fatḥa (a) to kreska nad, kasra (i) to kreska pod, ḍamma (u) to mała pętelka nad. Sukūn (ْ) to „brak samogłoski”, a szadda (ّ) podwaja spółgłoskę. Długie ā, ī, ū to alif, jā’ i wāw.",
+      "items": [
+        {
+          "id": "ar-u4-01",
+          "k": "l",
+          "t": "ك",
+          "r": "kāf",
+          "pl": "k",
+          "hint": "jak litera K z dodaną kreską"
+        },
+        {
+          "id": "ar-u4-02",
+          "k": "l",
+          "t": "ل",
+          "r": "lām",
+          "pl": "l",
+          "hint": "wysoka laska z haczykiem, jak litera L"
+        },
+        {
+          "id": "ar-u4-03",
+          "k": "l",
+          "t": "م",
+          "r": "mīm",
+          "pl": "m",
+          "hint": "mała pętla z ogonkiem, jak główka na kresce"
+        },
+        {
+          "id": "ar-u4-04",
+          "k": "l",
+          "t": "ن",
+          "r": "nūn",
+          "pl": "n",
+          "hint": "miska z jedną kropką nad sobą"
+        },
+        {
+          "id": "ar-u4-05",
+          "k": "l",
+          "t": "ه",
+          "r": "hā’",
+          "pl": "h",
+          "hint": "jak okrągła głowa kotka, lekkie h"
+        },
+        {
+          "id": "ar-u4-06",
+          "k": "l",
+          "t": "و",
+          "r": "wāw",
+          "pl": "w / ū (długie u)",
+          "hint": "pętla z ogonem, jak cyfra 9"
+        },
+        {
+          "id": "ar-u4-07",
+          "k": "l",
+          "t": "ي",
+          "r": "jā’",
+          "pl": "j / ī (długie i)",
+          "hint": "dwie kropki pod spodem, jak dwa oczka"
+        }
+      ]
+    },
+    {
+      "id": "ar-u5",
+      "title": "Pierwszy kontakt",
+      "icon": "👋",
+      "tip": "Wiele przysłówków kończy się na -an (tanwīn): marḥaban, szukran, ahlan, ‘afwan. Gdy znasz ten wzór, rozpoznasz ich dziesiątki. Salām to „pokój”, jak hebrajskie szalom.",
+      "items": [
+        {
+          "id": "ar-u5-01",
+          "k": "w",
+          "t": "مَرْحَبًا",
+          "r": "marḥaban",
+          "pl": "cześć"
+        },
+        {
+          "id": "ar-u5-02",
+          "k": "w",
+          "t": "أَهْلًا",
+          "r": "’ahlan",
+          "pl": "witaj",
+          "hint": "pełne: ahlan wa sahlan"
+        },
+        {
+          "id": "ar-u5-03",
+          "k": "w",
+          "t": "شُكْرًا",
+          "r": "szukran",
+          "pl": "dziękuję"
+        },
+        {
+          "id": "ar-u5-04",
+          "k": "w",
+          "t": "نَعَمْ",
+          "r": "na‘am",
+          "pl": "tak"
+        },
+        {
+          "id": "ar-u5-05",
+          "k": "w",
+          "t": "لَا",
+          "r": "lā",
+          "pl": "nie"
+        },
+        {
+          "id": "ar-u5-06",
+          "k": "w",
+          "t": "آسِف",
+          "r": "’āsif",
+          "pl": "przepraszam (mówi mężczyzna)"
+        },
+        {
+          "id": "ar-u5-07",
+          "k": "w",
+          "t": "عَفْوًا",
+          "r": "‘afwan",
+          "pl": "proszę bardzo"
+        },
+        {
+          "id": "ar-u5-08",
+          "k": "w",
+          "t": "صَبَاح",
+          "r": "ṣabāḥ",
+          "pl": "poranek",
+          "hint": "jak tureckie sabah"
+        },
+        {
+          "id": "ar-u5-09",
+          "k": "p",
+          "t": "صَبَاحُ الْخَيْر",
+          "r": "ṣabāḥu l-chajr",
+          "pl": "dzień dobry (rano)"
+        },
+        {
+          "id": "ar-u5-10",
+          "k": "p",
+          "t": "كَيْفَ حَالُك",
+          "r": "kajfa ḥāluk",
+          "pl": "jak się masz? (do mężczyzny)"
+        },
+        {
+          "id": "ar-u5-11",
+          "k": "p",
+          "t": "أَنَا بِخَيْر شُكْرًا",
+          "r": "’anā bichajr, szukran",
+          "pl": "u mnie dobrze, dziękuję"
+        },
+        {
+          "id": "ar-u5-12",
+          "k": "p",
+          "t": "لَا أَفْهَم",
+          "r": "lā ’afham",
+          "pl": "nie rozumiem"
+        },
+        {
+          "id": "ar-u5-13",
+          "k": "p",
+          "t": "مَعَ السَّلَامَة",
+          "r": "ma‘a s-salāma",
+          "pl": "do widzenia"
+        }
+      ]
+    },
+    {
+      "id": "ar-u6",
+      "title": "Kim jestem",
+      "icon": "🪪",
+      "tip": "W arabskim nie ma „jestem” w czasie teraźniejszym: mówisz po prostu أَنَا بُولَنْدِيّ, „ja Polak”, bez czasownika, jak po rosyjsku. „Z” to مِنْ (min), „w” to فِي (fī).",
+      "items": [
+        {
+          "id": "ar-u6-01",
+          "k": "w",
+          "t": "أَنَا",
+          "r": "’anā",
+          "pl": "ja"
+        },
+        {
+          "id": "ar-u6-02",
+          "k": "w",
+          "t": "أَنْتَ",
+          "r": "’anta",
+          "pl": "ty (do mężczyzny)"
+        },
+        {
+          "id": "ar-u6-03",
+          "k": "w",
+          "t": "وَأَنْتَ",
+          "r": "wa-’anta",
+          "pl": "a ty?"
+        },
+        {
+          "id": "ar-u6-04",
+          "k": "w",
+          "t": "اِسْم",
+          "r": "ism",
+          "pl": "imię",
+          "hint": "brzmi trochę jak polskie „imię”"
+        },
+        {
+          "id": "ar-u6-05",
+          "k": "w",
+          "t": "بُولَنْدَا",
+          "r": "būlandā",
+          "pl": "Polska",
+          "hint": "jak ang. Poland"
+        },
+        {
+          "id": "ar-u6-06",
+          "k": "w",
+          "t": "صَدِيق",
+          "r": "ṣadīq",
+          "pl": "przyjaciel"
+        },
+        {
+          "id": "ar-u6-07",
+          "k": "w",
+          "t": "عَمَل",
+          "r": "‘amal",
+          "pl": "praca"
+        },
+        {
+          "id": "ar-u6-08",
+          "k": "w",
+          "t": "شَرِكَة",
+          "r": "szarika",
+          "pl": "firma",
+          "hint": "jak ang. share: spółka to wspólny udział"
+        },
+        {
+          "id": "ar-u6-09",
+          "k": "p",
+          "t": "اِسْمِي آدَم",
+          "r": "ismī ’ādam",
+          "pl": "mam na imię Adam"
+        },
+        {
+          "id": "ar-u6-10",
+          "k": "p",
+          "t": "أَنَا مِنْ بُولَنْدَا",
+          "r": "’anā min būlandā",
+          "pl": "jestem z Polski"
+        },
+        {
+          "id": "ar-u6-11",
+          "k": "p",
+          "t": "أَنَا رَجُلُ أَعْمَال",
+          "r": "’anā radżulu ’a‘māl",
+          "pl": "jestem biznesmenem"
+        },
+        {
+          "id": "ar-u6-12",
+          "k": "p",
+          "t": "أَعْمَلُ فِي الْمَبِيعَات",
+          "r": "’a‘malu fī l-mabī‘āt",
+          "pl": "pracuję w sprzedaży"
+        },
+        {
+          "id": "ar-u6-13",
+          "k": "p",
+          "t": "هَلْ تَتَكَلَّمُ الْإِنْجِلِيزِيَّة",
+          "r": "hal tatakallamu l-’indżilīzijja",
+          "pl": "mówisz po angielsku? (do mężczyzny)"
+        }
+      ]
+    },
+    {
+      "id": "ar-u7",
+      "title": "Liczby i pieniądze",
+      "icon": "💰",
+      "tip": "Na start ucz się liczb jako gotowych słów: 1, 2, 3, 5, 10, 100. Najważniejsze pytanie targu to بِكَمْ, „za ile?”. Dodaj جِدًّا (bardzo) i masz „za drogo”.",
+      "items": [
+        {
+          "id": "ar-u7-01",
+          "k": "w",
+          "t": "وَاحِد",
+          "r": "wāḥid",
+          "pl": "jeden"
+        },
+        {
+          "id": "ar-u7-02",
+          "k": "w",
+          "t": "اِثْنَان",
+          "r": "ithnān",
+          "pl": "dwa"
+        },
+        {
+          "id": "ar-u7-03",
+          "k": "w",
+          "t": "ثَلَاثَة",
+          "r": "thalātha",
+          "pl": "trzy"
+        },
+        {
+          "id": "ar-u7-04",
+          "k": "w",
+          "t": "خَمْسَة",
+          "r": "chamsa",
+          "pl": "pięć"
+        },
+        {
+          "id": "ar-u7-05",
+          "k": "w",
+          "t": "عَشَرَة",
+          "r": "‘aszara",
+          "pl": "dziesięć"
+        },
+        {
+          "id": "ar-u7-06",
+          "k": "w",
+          "t": "مِئَة",
+          "r": "mi’a",
+          "pl": "sto"
+        },
+        {
+          "id": "ar-u7-07",
+          "k": "w",
+          "t": "مَال",
+          "r": "māl",
+          "pl": "pieniądze"
+        },
+        {
+          "id": "ar-u7-08",
+          "k": "w",
+          "t": "سِعْر",
+          "r": "si‘r",
+          "pl": "cena"
+        },
+        {
+          "id": "ar-u7-09",
+          "k": "p",
+          "t": "بِكَمْ هَذَا",
+          "r": "bikam hādhā",
+          "pl": "ile to kosztuje?"
+        },
+        {
+          "id": "ar-u7-10",
+          "k": "p",
+          "t": "غَالٍ جِدًّا",
+          "r": "ghālin dżiddan",
+          "pl": "za drogo"
+        },
+        {
+          "id": "ar-u7-11",
+          "k": "p",
+          "t": "سِعْرٌ جَيِّد",
+          "r": "si‘run dżajjid",
+          "pl": "dobra cena"
+        },
+        {
+          "id": "ar-u7-12",
+          "k": "p",
+          "t": "نِصْف نِصْف",
+          "r": "niṣf niṣf",
+          "pl": "pół na pół"
+        },
+        {
+          "id": "ar-u7-13",
+          "k": "p",
+          "t": "سَأَدْفَعُ بِالْبِطَاقَة",
+          "r": "sa’adfa‘u bi-l-biṭāqa",
+          "pl": "zapłacę kartą"
+        }
+      ]
+    },
+    {
+      "id": "ar-u8",
+      "title": "Hotel i podróż",
+      "icon": "🏨",
+      "tip": "Rodzajnik to ال (al-), doklejony do rzeczownika: فُنْدُق → الْفُنْدُق. Przed literami jak t, d, r, s, sz, n „l” zlewa się z nimi: as-sā‘a, nie al-sā‘a. Do tego bi- („przy, za”), li- („dla”), wa- („i”) kleją się do słowa.",
+      "items": [
+        {
+          "id": "ar-u8-01",
+          "k": "w",
+          "t": "فُنْدُق",
+          "r": "funduq",
+          "pl": "hotel"
+        },
+        {
+          "id": "ar-u8-02",
+          "k": "w",
+          "t": "غُرْفَة",
+          "r": "ghurfa",
+          "pl": "pokój"
+        },
+        {
+          "id": "ar-u8-03",
+          "k": "w",
+          "t": "مِفْتَاح",
+          "r": "miftāḥ",
+          "pl": "klucz"
+        },
+        {
+          "id": "ar-u8-04",
+          "k": "w",
+          "t": "مَطَار",
+          "r": "maṭār",
+          "pl": "lotnisko"
+        },
+        {
+          "id": "ar-u8-05",
+          "k": "w",
+          "t": "تَاكْسِي",
+          "r": "tāksī",
+          "pl": "taksówka",
+          "hint": "jak polskie taksówka"
+        },
+        {
+          "id": "ar-u8-06",
+          "k": "w",
+          "t": "تَذْكِرَة",
+          "r": "tadhkira",
+          "pl": "bilet"
+        },
+        {
+          "id": "ar-u8-07",
+          "k": "w",
+          "t": "شَارِع",
+          "r": "szāri‘",
+          "pl": "ulica"
+        },
+        {
+          "id": "ar-u8-08",
+          "k": "w",
+          "t": "جَوَاز",
+          "r": "dżawāz",
+          "pl": "paszport"
+        },
+        {
+          "id": "ar-u8-09",
+          "k": "p",
+          "t": "عِنْدِي حَجْز",
+          "r": "‘indī ḥadżz",
+          "pl": "mam rezerwację"
+        },
+        {
+          "id": "ar-u8-10",
+          "k": "p",
+          "t": "أَيْنَ الْفُنْدُق",
+          "r": "’ajna l-funduq",
+          "pl": "gdzie jest hotel?"
+        },
+        {
+          "id": "ar-u8-11",
+          "k": "p",
+          "t": "إِلَى الْمَطَار مِنْ فَضْلِك",
+          "r": "’ilā l-maṭār min faḍlik",
+          "pl": "na lotnisko, proszę"
+        },
+        {
+          "id": "ar-u8-12",
+          "k": "p",
+          "t": "لَيْلَة وَاحِدَة",
+          "r": "lajla wāḥida",
+          "pl": "jedna noc"
+        },
+        {
+          "id": "ar-u8-13",
+          "k": "p",
+          "t": "مَا كَلِمَةُ سِرِّ الْوَايْفَاي",
+          "r": "mā kalimatu sirri l-wajfaj",
+          "pl": "jakie jest hasło do wifi?"
+        }
+      ]
+    },
+    {
+      "id": "ar-u9",
+      "title": "Jedzenie i kawa",
+      "icon": "☕",
+      "tip": "Dwa słowa znasz już po polsku: kawa to qahwa, a cukier to sukkar (stąd też ang. sugar). Prośbę „poproszę kawę” budujesz z rzeczownika z końcówką -an (قَهْوَةً) plus مِنْ فَضْلِك.",
+      "items": [
+        {
+          "id": "ar-u9-01",
+          "k": "w",
+          "t": "قَهْوَة",
+          "r": "qahwa",
+          "pl": "kawa",
+          "hint": "kawa przyszła do nas z arabskiego qahwa"
+        },
+        {
+          "id": "ar-u9-02",
+          "k": "w",
+          "t": "مَاء",
+          "r": "mā’",
+          "pl": "woda"
+        },
+        {
+          "id": "ar-u9-03",
+          "k": "w",
+          "t": "لَحْم",
+          "r": "laḥm",
+          "pl": "mięso"
+        },
+        {
+          "id": "ar-u9-04",
+          "k": "w",
+          "t": "دَجَاج",
+          "r": "dadżādż",
+          "pl": "kurczak"
+        },
+        {
+          "id": "ar-u9-05",
+          "k": "w",
+          "t": "أَرُزّ",
+          "r": "’aruzz",
+          "pl": "ryż",
+          "hint": "ryż: rice, arroz, ryż: wszystko od arabskiego ruzz"
+        },
+        {
+          "id": "ar-u9-06",
+          "k": "w",
+          "t": "خُبْز",
+          "r": "chubz",
+          "pl": "chleb"
+        },
+        {
+          "id": "ar-u9-07",
+          "k": "w",
+          "t": "سُكَّر",
+          "r": "sukkar",
+          "pl": "cukier",
+          "hint": "cukier i ang. sugar od arabskiego sukkar"
+        },
+        {
+          "id": "ar-u9-08",
+          "k": "w",
+          "t": "حِسَاب",
+          "r": "ḥisāb",
+          "pl": "rachunek"
+        },
+        {
+          "id": "ar-u9-09",
+          "k": "p",
+          "t": "قَهْوَةً مِنْ فَضْلِك",
+          "r": "qahwatan min faḍlik",
+          "pl": "poproszę kawę"
+        },
+        {
+          "id": "ar-u9-10",
+          "k": "p",
+          "t": "الْحِسَاب مِنْ فَضْلِك",
+          "r": "al-ḥisāb min faḍlik",
+          "pl": "rachunek, proszę"
+        },
+        {
+          "id": "ar-u9-11",
+          "k": "p",
+          "t": "بِدُونِ سُكَّر",
+          "r": "bidūni sukkar",
+          "pl": "bez cukru"
+        },
+        {
+          "id": "ar-u9-12",
+          "k": "p",
+          "t": "أَنَا جَائِع",
+          "r": "’anā dżā’i‘",
+          "pl": "jestem głodny"
+        },
+        {
+          "id": "ar-u9-13",
+          "k": "p",
+          "t": "لَذِيذٌ جِدًّا",
+          "r": "ladhīdhun dżiddan",
+          "pl": "bardzo smaczne"
+        }
+      ]
+    },
+    {
+      "id": "ar-u10",
+      "title": "Interesy",
+      "icon": "🤝",
+      "tip": "Arabski nie ma czasownika „mieć”: mówisz „u mnie jest”: عِنْدِي (‘indī) „mam”, لَدَيْنَا (ladajnā) „mamy”. Dzięki temu „mam ofertę” to tylko dwa słowa: عِنْدِي عَرْض.",
+      "items": [
+        {
+          "id": "ar-u10-01",
+          "k": "w",
+          "t": "اِجْتِمَاع",
+          "r": "idżtimā‘",
+          "pl": "spotkanie"
+        },
+        {
+          "id": "ar-u10-02",
+          "k": "w",
+          "t": "صَفْقَة",
+          "r": "ṣafqa",
+          "pl": "umowa (transakcja)"
+        },
+        {
+          "id": "ar-u10-03",
+          "k": "w",
+          "t": "عَمِيل",
+          "r": "‘amīl",
+          "pl": "klient"
+        },
+        {
+          "id": "ar-u10-04",
+          "k": "w",
+          "t": "عَرْض",
+          "r": "‘arḍ",
+          "pl": "oferta"
+        },
+        {
+          "id": "ar-u10-05",
+          "k": "w",
+          "t": "رِبْح",
+          "r": "ribḥ",
+          "pl": "zysk"
+        },
+        {
+          "id": "ar-u10-06",
+          "k": "w",
+          "t": "شَرِيك",
+          "r": "szarīk",
+          "pl": "partner",
+          "hint": "jak ang. share: ten, z kim się dzielisz"
+        },
+        {
+          "id": "ar-u10-07",
+          "k": "w",
+          "t": "وَقْت",
+          "r": "waqt",
+          "pl": "czas"
+        },
+        {
+          "id": "ar-u10-08",
+          "k": "w",
+          "t": "سُؤَال",
+          "r": "su’āl",
+          "pl": "pytanie"
+        },
+        {
+          "id": "ar-u10-09",
+          "k": "p",
+          "t": "هَيَّا نَتَكَلَّم",
+          "r": "hajjā natakallam",
+          "pl": "porozmawiajmy"
+        },
+        {
+          "id": "ar-u10-10",
+          "k": "p",
+          "t": "أَنَا مُوَافِق",
+          "r": "’anā muwāfiq",
+          "pl": "zgadzam się"
+        },
+        {
+          "id": "ar-u10-11",
+          "k": "p",
+          "t": "عِنْدِي عَرْض",
+          "r": "‘indī ‘arḍ",
+          "pl": "mam ofertę"
+        },
+        {
+          "id": "ar-u10-12",
+          "k": "p",
+          "t": "لَدَيْنَا صَفْقَة",
+          "r": "ladajnā ṣafqa",
+          "pl": "mamy umowę"
+        },
+        {
+          "id": "ar-u10-13",
+          "k": "p",
+          "t": "اِتَّصِلْ بِي غَدًا",
+          "r": "ittaṣil bī ghadan",
+          "pl": "zadzwoń do mnie jutro"
+        }
+      ]
+    },
+    {
+      "id": "ar-u11",
+      "title": "Sport i trening",
+      "icon": "⚽",
+      "tip": "Czasownik w czasie teraźniejszym zaczyna się od przedrostka osoby: أ- (ja), ن- (my), ت- (ty), ي- (on). Stąd أَتَدَرَّب „trenuję”, نَذْهَب „idziemy”, يَلْعَب „gra”. Piłka to كُرَة, jak nasza „kula”.",
+      "items": [
+        {
+          "id": "ar-u11-01",
+          "k": "w",
+          "t": "مُبَارَاة",
+          "r": "mubārā",
+          "pl": "mecz"
+        },
+        {
+          "id": "ar-u11-02",
+          "k": "w",
+          "t": "فَرِيق",
+          "r": "farīq",
+          "pl": "drużyna"
+        },
+        {
+          "id": "ar-u11-03",
+          "k": "w",
+          "t": "هَدَف",
+          "r": "hadaf",
+          "pl": "gol"
+        },
+        {
+          "id": "ar-u11-04",
+          "k": "w",
+          "t": "فَوْز",
+          "r": "fawz",
+          "pl": "zwycięstwo"
+        },
+        {
+          "id": "ar-u11-05",
+          "k": "w",
+          "t": "خَسَارَة",
+          "r": "chasāra",
+          "pl": "porażka"
+        },
+        {
+          "id": "ar-u11-06",
+          "k": "w",
+          "t": "تَمْرِين",
+          "r": "tamrīn",
+          "pl": "trening"
+        },
+        {
+          "id": "ar-u11-07",
+          "k": "w",
+          "t": "قَوِيّ",
+          "r": "qawī",
+          "pl": "silny"
+        },
+        {
+          "id": "ar-u11-08",
+          "k": "w",
+          "t": "كُرَة",
+          "r": "kura",
+          "pl": "piłka",
+          "hint": "jak polska kula"
+        },
+        {
+          "id": "ar-u11-09",
+          "k": "p",
+          "t": "مَنْ يَلْعَبُ الْيَوْم",
+          "r": "man jal‘abu l-jawm",
+          "pl": "kto gra dzisiaj?"
+        },
+        {
+          "id": "ar-u11-10",
+          "k": "p",
+          "t": "فُزْنَا فِي الْمُبَارَاة",
+          "r": "fuznā fī l-mubārā",
+          "pl": "wygraliśmy mecz"
+        },
+        {
+          "id": "ar-u11-11",
+          "k": "p",
+          "t": "مَا هِيَ النَّتِيجَة",
+          "r": "mā hija n-natīdża",
+          "pl": "jaki jest wynik?"
+        },
+        {
+          "id": "ar-u11-12",
+          "k": "p",
+          "t": "أَتَدَرَّبُ كُلَّ يَوْم",
+          "r": "’atadarrabu kulla jawm",
+          "pl": "trenuję codziennie"
+        },
+        {
+          "id": "ar-u11-13",
+          "k": "p",
+          "t": "حَظًّا سَعِيدًا",
+          "r": "ḥaẓẓan sa‘īdan",
+          "pl": "powodzenia"
+        }
+      ]
+    },
+    {
+      "id": "ar-u12",
+      "title": "Czas i plany",
+      "icon": "📅",
+      "tip": "Dni tygodnia to w większości liczby: poniedziałek to „drugi” (al-ithnajn), a piątek (al-dżumu‘a) to „dzień zbierania się” na modlitwę. „Nie mam” mówisz لَيْسَ عِنْدِي, dosłownie „nie u mnie”.",
+      "items": [
+        {
+          "id": "ar-u12-01",
+          "k": "w",
+          "t": "الْيَوْم",
+          "r": "al-jawm",
+          "pl": "dzisiaj"
+        },
+        {
+          "id": "ar-u12-02",
+          "k": "w",
+          "t": "غَدًا",
+          "r": "ghadan",
+          "pl": "jutro"
+        },
+        {
+          "id": "ar-u12-03",
+          "k": "w",
+          "t": "الْآنَ",
+          "r": "al-’āna",
+          "pl": "teraz"
+        },
+        {
+          "id": "ar-u12-04",
+          "k": "w",
+          "t": "سَاعَة",
+          "r": "sā‘a",
+          "pl": "godzina"
+        },
+        {
+          "id": "ar-u12-05",
+          "k": "w",
+          "t": "أُسْبُوع",
+          "r": "’usbū‘",
+          "pl": "tydzień"
+        },
+        {
+          "id": "ar-u12-06",
+          "k": "w",
+          "t": "مَتَى",
+          "r": "matā",
+          "pl": "kiedy"
+        },
+        {
+          "id": "ar-u12-07",
+          "k": "w",
+          "t": "الِاثْنَيْن",
+          "r": "al-ithnajn",
+          "pl": "poniedziałek",
+          "hint": "dosłownie: „ten drugi” dzień"
+        },
+        {
+          "id": "ar-u12-08",
+          "k": "w",
+          "t": "الْجُمُعَة",
+          "r": "al-dżumu‘a",
+          "pl": "piątek"
+        },
+        {
+          "id": "ar-u12-09",
+          "k": "p",
+          "t": "أَرَاكَ غَدًا",
+          "r": "’arāka ghadan",
+          "pl": "do zobaczenia jutro"
+        },
+        {
+          "id": "ar-u12-10",
+          "k": "p",
+          "t": "فِي أَيِّ سَاعَة",
+          "r": "fī ’ajji sā‘a",
+          "pl": "o której godzinie?"
+        },
+        {
+          "id": "ar-u12-11",
+          "k": "p",
+          "t": "لَيْسَ عِنْدِي وَقْت",
+          "r": "lajsa ‘indī waqt",
+          "pl": "nie mam czasu"
+        },
+        {
+          "id": "ar-u12-12",
+          "k": "p",
+          "t": "هَيَّا نَذْهَب",
+          "r": "hajjā nadhhab",
+          "pl": "chodźmy"
+        },
+        {
+          "id": "ar-u12-13",
+          "k": "p",
+          "t": "فِي السَّاعَة الثَّامِنَة",
+          "r": "fī s-sā‘a th-thāmina",
+          "pl": "o ósmej"
+        }
+      ]
+    }
+  ]
+}
