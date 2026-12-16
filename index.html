@@ -114,8 +114,10 @@ h1,h2,h3{font-family:var(--fd);margin:0;letter-spacing:.02em}
 .opt.sel{border-color:var(--accent);box-shadow:var(--glow)}
 .opt.gone{opacity:.25;pointer-events:none;border-color:var(--ok)}
 @keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.cols .opts{align-content:start}
+.cols{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:10px}
+.cols .opt{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 8px}
+.cols .opt.t{font-size:1.2rem}
+.insession #app{display:none}
 .ans{min-height:64px;border-bottom:2px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;padding:8px 0;margin-bottom:16px;align-content:flex-start}
 .pool{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .tile{padding:10px 14px;border-radius:12px;background:var(--card);border:1.5px solid var(--line);font-size:1.15rem;font-weight:700}
@@ -386,10 +388,10 @@ function vProfile(){const r=rankOf(S.xp),ls=liveStreak();
     <div class="set"><span>Większy tekst</span>${sel('big',[[false,'nie'],[true,'tak']])}</div>
     <div class="set"><span>Bez animacji</span>${sel('calm',[[false,'nie'],[true,'tak']])}</div></div>
   <div class="card"><h3>Przypomnienia (Telegram)</h3><p class="sub">${linkMsg()}</p>
-    ${!S.set.key||link==='badkey'?`<div class="set"><input type="text" id="pairkey" placeholder="kod z bota" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" style="flex:1;min-width:0"><button class="btn" style="width:auto;padding:10px 16px" data-a="pair">Połącz</button></div>`:''}
+    ${!S.set.key||link==='badkey'?`<div class="set"><input type="text" id="pairkey" placeholder="kod z bota" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" style="flex:1;min-width:0"><button class="btn" style="width:auto;padding:10px 16px" data-a="botpair">Połącz</button></div>`:''}
     ${S.set.key?`<div class="set"><span>Przypomnienie</span><input type="time" data-set="remind" value="${esc(S.set.remind)}"></div>
     <div class="set"><span>Ratunek serii</span><input type="time" data-set="rescue" value="${esc(S.set.rescue)}"></div>
-    <button class="btn ghost" style="margin-top:10px" data-a="unpair">Rozłącz</button>`:''}</div>
+    <button class="btn ghost" style="margin-top:10px" data-a="botunpair">Rozłącz</button>`:''}</div>
   <div class="card"><h3>Kopia zapasowa</h3><p class="sub">Postęp żyje w tej przeglądarce. Skopiuj go, żeby przenieść na inne urządzenie.</p>
     <div class="row"><button class="btn ghost" data-a="export">Kopiuj kopię</button><button class="btn ghost" data-a="import">Wczytaj kopię</button></div>
     <button class="btn ghost" style="margin-top:8px;color:var(--bad)" data-a="reset">Wyczyść postęp</button></div>`;}
@@ -418,7 +420,7 @@ function mTip(ui){const u=course.units[ui];modal(`<h2>${esc(u.icon)} ${esc(u.tit
 function mConfirm(text,yes,act){modal(`<h2>${esc(text)}</h2><div class="row" style="margin-top:12px"><button class="btn ghost" data-a="close">Zostaję</button><button class="btn" data-a="${act}">${esc(yes)}</button></div>`);}
 
 /* ===== session engine ===== */
-let L=null,timerId=null;
+let L=null,timerId=null,homeY=0;
 function distract(it,n){const pool=course.all.filter(x=>x.id!==it.id&&x.k===it.k&&normT(x.pl)!==normT(it.pl)&&normT(x.t)!==normT(it.t));
   const near=pool.filter(x=>x.u===it.u),known=pool.filter(x=>x.u!==it.u&&st(x)),close=pool.filter(x=>Math.abs(x.u-it.u)===1),out=[];
   for(const g of [shuffle(near).slice(0,2),shuffle(known),shuffle(near),shuffle(close),shuffle(pool)])for(const x of g)if(out.length<n&&!out.includes(x))out.push(x);
@@ -435,6 +437,7 @@ function buildLesson(news,revs,E){const q=[],second=[];
   revs.forEach(it=>second.push(reviewStep(it)));
   return q.concat(shuffle(second));}
 function startSession(mode,q,o){L=Object.assign({mode,q,i:0,xp:0,right:0,wrong:0,combo:0,res:{},known:new Set(),news:[],revs:[],t0:Date.now()},o||{});
+  if(!document.body.classList.contains('insession')){homeY=window.scrollY;document.body.classList.add('insession');}
   closeModal();$('#session').classList.remove('hide');$('#tabs').classList.add('hide');$('#timer').classList.toggle('hide',mode!=='blitz');renderStep();}
 function startLesson(){const E=ENERGY[S.set.energy],news=nextNew(E.n);if(!news.length)return startReview();
   const ids=new Set(news.map(x=>x.id)),revs=dueItems().filter(x=>!ids.has(x.id)).slice(0,E.rev);
@@ -485,8 +488,8 @@ function rListen(s){const it=s.item,opts=shuffle([it].concat(distract(it,3)));s.
     <div class="opts">${opts.map((o,i)=>`<button class="opt t ${course.code==='ar'?'ar':''}" data-a="opt" data-i="${i}" ${course.rtl?'dir="rtl"':''}>${esc(o.t)}</button>`).join('')}</div></div>`;
   speak(it);}
 function rMatch(s){s.left=shuffle(s.items);s.right=shuffle(s.items);s.sel={};s.done=0;s.miss=new Set();
-  $('#stage').innerHTML=`<div class="ex"><div class="q"><div class="tag">Połącz pary</div></div><div class="cols"><div class="opts">${s.left.map(o=>`<button class="opt t ${course.code==='ar'?'ar':''}" data-a="pair" data-side="l" data-id="${o.id}" ${course.rtl?'dir="rtl"':''}>${esc(o.t)}</button>`).join('')}</div>
-    <div class="opts">${s.right.map(o=>`<button class="opt" data-a="pair" data-side="r" data-id="${o.id}">${esc(o.pl)}</button>`).join('')}</div></div></div>`;}
+  $('#stage').innerHTML=`<div class="ex"><div class="q"><div class="tag">Połącz pary</div></div><div class="cols">${s.left.map((o,i)=>{const r=s.right[i];
+    return `<button class="opt t ${course.code==='ar'?'ar':''}" data-a="pair" data-side="l" data-id="${o.id}" ${course.rtl?'dir="rtl"':''}>${esc(o.t)}</button><button class="opt" data-a="pair" data-side="r" data-id="${r.id}">${esc(r.pl)}</button>`;}).join('')}</div></div>`;}
 function rBuild(s){const it=s.item,exp=tokens(it);s.exp=exp;const set=new Set(exp.map(normT)),extra=[];
   for(const x of shuffle(course.all.filter(o=>o.k!=='l'&&o.id!==it.id&&(st(o)||o.u===it.u)))){for(const tk of tokens(x)){if(extra.length<2&&!set.has(normT(tk))){extra.push(tk);set.add(normT(tk));}}if(extra.length>=2)break;}
   s.tiles=shuffle(exp.concat(extra));s.pick=[];
@@ -546,7 +549,7 @@ function finish(){clearInterval(timerId);clearTimeout(L.auto);const t=today(),m=
     ${note?`<p class="sub">${esc(note)}</p>`:''}</div>`;
   $('#sfoot').innerHTML=`${more?`<button class="btn" data-a="lesson">Następna lekcja →</button>`:''}${sug}${due>0&&m!=='review'?`<button class="btn ghost" style="margin-top:8px" data-a="review">Powtórka · ${due}</button>`:''}<button class="btn ghost" style="margin-top:8px" data-a="done">Na dziś koniec</button>`;
   L.finished=true;}
-function closeSession(){clearInterval(timerId);if(L)clearTimeout(L.auto);L=null;try{hasTTS&&speechSynthesis.cancel();}catch(e){}$('#session').classList.add('hide');$('#tabs').classList.remove('hide');closeModal();render();}
+function closeSession(){clearInterval(timerId);if(L)clearTimeout(L.auto);L=null;try{hasTTS&&speechSynthesis.cancel();}catch(e){}$('#session').classList.add('hide');$('#tabs').classList.remove('hide');document.body.classList.remove('insession');closeModal();render();window.scrollTo(0,homeY);}
 
 /* ===== actions ===== */
 const ACT = {
@@ -594,8 +597,8 @@ const ACT = {
   copybk(){const ta=$('#bk');ta.select();(navigator.clipboard?navigator.clipboard.writeText(ta.value):Promise.reject()).then(()=>toast('Skopiowano.')).catch(()=>{try{document.execCommand('copy');toast('Skopiowano.');}catch(e){toast('Zaznacz i skopiuj ręcznie.');}});},
   import(){modal(`<h2>Wczytaj kopię</h2><p class="sub">Wklej tekst kopii. Zastąpi postęp na tym urządzeniu.</p><textarea id="bk" placeholder="{...}"></textarea><div class="row" style="margin-top:10px"><button class="btn" data-a="loadbk">Wczytaj</button><button class="btn ghost" data-a="close">Anuluj</button></div>`);},
   async loadbk(){try{const j=JSON.parse($('#bk').value);if(!j||j.v!==1||!j.items)throw 0;const key=S.set.key;localStorage.setItem(KEY,JSON.stringify(j));load();if(key&&!S.set.key)S.set.key=key;save();if(S.course)course=await loadCourse(S.course);closeModal();render();toast('Kopia wczytana.');}catch(e){toast('To nie wygląda na kopię Poliglota.');}},
-  pair(){const v=($('#pairkey').value||'').trim();if(!/^[A-Za-z0-9_-]{16,64}$/.test(v))return toast('To nie wygląda na kod z bota.');S.set.key=v;link='';save();render();ping().then(r=>{if(r==='ok')toast('Połączono z botem.');});},
-  unpair(){S.set.key='';link='';save();render();},
+  botpair(){const v=($('#pairkey').value||'').trim();if(!/^[A-Za-z0-9_-]{16,64}$/.test(v))return toast('To nie wygląda na kod z bota.');S.set.key=v;link='';save();render();ping().then(r=>{if(r==='ok')toast('Połączono z botem.');});},
+  botunpair(){S.set.key='';link='';save();render();},
   reset(){mConfirm('Wyczyścić cały postęp na tym urządzeniu?','Wyczyść','reset2');},
   reset2(){const key=S.set.key;S=DEF();S.set.key=key;save();course=null;closeModal();tab='home';render();}
 };
