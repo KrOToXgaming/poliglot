@@ -199,6 +199,7 @@ html.calm *{animation:none!important;transition:none!important}
 const API = 'https://vps.tail9310a3.ts.net:8443';   // reminder bot's report endpoint; it only answers reports that carry the secret code
 const TIME = /^([01]\d|2[0-3]):[0-5]\d$/;
 const KEY = 'poliglot-v1';
+const VERSION = 4;         // shown in Profil and reported to the bot; raise it with CACHE in sw.js on every release
 const COURSES = [
   {code:'la',name:'Łacina',glyph:'LA',col:'#ffd84a'},
   {code:'ar',name:'Arabski',glyph:'ع',col:'#5dff95'},
@@ -314,7 +315,7 @@ function newBadges(){const out=[];BADGES.forEach(b=>{if(!S.badges[b[0]]&&b[3](S)
 
 /* ===== reminder sync (Telegram bot) ===== */
 let link='';   // '' unknown, 'ok', 'badkey', 'off'
-function ping(times){if(!API||!S.set.key)return Promise.resolve('');const was=link,ls=liveStreak(),p={key:S.set.key,date:today(),done:!!ls.done,streak:ls.n,course:course?course.meta.name:''};
+function ping(times){if(!API||!S.set.key)return Promise.resolve('');const was=link,ls=liveStreak(),p={key:S.set.key,date:today(),done:!!ls.done,streak:ls.n,course:course?course.meta.name:'',v:VERSION};
   if(times){p.remind=S.set.remind;p.rescue=S.set.rescue;}
   return fetch(API+'/ping',{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)}).then(async r=>{let ch=false;
     if(r.status===200){link='ok';const j=await r.json();if(TIME.test(j.remind)&&TIME.test(j.rescue)&&(j.remind!==S.set.remind||j.rescue!==S.set.rescue)){S.set.remind=j.remind;S.set.rescue=j.rescue;save();ch=true;}}
@@ -394,7 +395,8 @@ function vProfile(){const r=rankOf(S.xp),ls=liveStreak();
     <button class="btn ghost" style="margin-top:10px" data-a="botunpair">Rozłącz</button>`:''}</div>
   <div class="card"><h3>Kopia zapasowa</h3><p class="sub">Postęp żyje w tej przeglądarce. Skopiuj go, żeby przenieść na inne urządzenie.</p>
     <div class="row"><button class="btn ghost" data-a="export">Kopiuj kopię</button><button class="btn ghost" data-a="import">Wczytaj kopię</button></div>
-    <button class="btn ghost" style="margin-top:8px;color:var(--bad)" data-a="reset">Wyczyść postęp</button></div>`;}
+    <button class="btn ghost" style="margin-top:8px;color:var(--bad)" data-a="reset">Wyczyść postęp</button></div>
+  <p class="sub" style="text-align:center">Poliglot · wersja ${VERSION}</p>`;}
 function linkMsg(){return !S.set.key?'Niepołączone. Napisz do bota /polacz, skopiuj kod i wklej go tutaj.'
   :link==='ok'?'Połączono ✓ Bot sam widzi, kiedy dzień jest zaliczony, i wtedy milczy.'
   :link==='badkey'?'Ten kod nie pasuje. Napisz do bota /polacz i wklej aktualny kod.'
@@ -420,7 +422,7 @@ function mTip(ui){const u=course.units[ui];modal(`<h2>${esc(u.icon)} ${esc(u.tit
 function mConfirm(text,yes,act){modal(`<h2>${esc(text)}</h2><div class="row" style="margin-top:12px"><button class="btn ghost" data-a="close">Zostaję</button><button class="btn" data-a="${act}">${esc(yes)}</button></div>`);}
 
 /* ===== session engine ===== */
-let L=null,timerId=null,homeY=0;
+let L=null,timerId=null,homeY=0,reloadDue=false;
 function distract(it,n){const pool=course.all.filter(x=>x.id!==it.id&&x.k===it.k&&normT(x.pl)!==normT(it.pl)&&normT(x.t)!==normT(it.t));
   const near=pool.filter(x=>x.u===it.u),known=pool.filter(x=>x.u!==it.u&&st(x)),close=pool.filter(x=>Math.abs(x.u-it.u)===1),out=[];
   for(const g of [shuffle(near).slice(0,2),shuffle(known),shuffle(near),shuffle(close),shuffle(pool)])for(const x of g)if(out.length<n&&!out.includes(x))out.push(x);
@@ -549,7 +551,7 @@ function finish(){clearInterval(timerId);clearTimeout(L.auto);const t=today(),m=
     ${note?`<p class="sub">${esc(note)}</p>`:''}</div>`;
   $('#sfoot').innerHTML=`${more?`<button class="btn" data-a="lesson">Następna lekcja →</button>`:''}${sug}${due>0&&m!=='review'?`<button class="btn ghost" style="margin-top:8px" data-a="review">Powtórka · ${due}</button>`:''}<button class="btn ghost" style="margin-top:8px" data-a="done">Na dziś koniec</button>`;
   L.finished=true;}
-function closeSession(){clearInterval(timerId);if(L)clearTimeout(L.auto);L=null;try{hasTTS&&speechSynthesis.cancel();}catch(e){}$('#session').classList.add('hide');$('#tabs').classList.remove('hide');document.body.classList.remove('insession');closeModal();render();window.scrollTo(0,homeY);}
+function closeSession(){clearInterval(timerId);if(L)clearTimeout(L.auto);L=null;try{hasTTS&&speechSynthesis.cancel();}catch(e){}$('#session').classList.add('hide');$('#tabs').classList.remove('hide');document.body.classList.remove('insession');closeModal();if(reloadDue)return location.reload();render();window.scrollTo(0,homeY);}
 
 /* ===== actions ===== */
 const ACT = {
@@ -614,7 +616,12 @@ document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.datase
   if(S.course){try{course=await loadCourse(S.course);}catch(e){course=null;}}
   render();ping();
   document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!L){render();ping();}});
-  if('serviceWorker' in navigator&&location.protocol==='https:'&&window.top===window){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}
+  // Offline cache + self-update: when a new version has been installed, reload once (never in the middle of a lesson).
+  if('serviceWorker' in navigator&&location.protocol==='https:'&&window.top===window){try{
+    let had=!!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!had){had=true;return;}if(L&&!L.finished){reloadDue=true;return;}location.reload();});
+    navigator.serviceWorker.register('sw.js').then(reg=>{document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update().catch(()=>{});});}).catch(()=>{});
+  }catch(e){}}
   window.__poliglot={get S(){return S;},get L(){return L;},get course(){return course;},save,render};
 })();
 </script>

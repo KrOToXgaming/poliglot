@@ -1,6 +1,6 @@
 // Offline cache: serve from cache at once, refresh in the background.
 // Bump CACHE on every release, or the phone keeps the old version one launch longer.
-const CACHE = 'poliglot-v3';
+const CACHE = 'poliglot-v4';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-180.png',
   'courses/la.json', 'courses/ar.json', 'courses/ru.json', 'courses/zh.json', 'courses/fr.json', 'courses/es.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
